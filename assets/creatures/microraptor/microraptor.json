@@ -1,0 +1,72 @@
+{
+  "name": "Microraptor",
+  "scientificName": "Microraptor gui",
+  "era": "Mesozoic",
+  "period": "Erken Kretase",
+  "gci": 4.6,
+  "diet": "Küçük omurgalılar ve diğer hayvansal besinler",
+  "region": "Jehol Biyotası · Liaoning, Çin",
+  "dimensions": "Yaklaşık 0,8 m toplam uzunluk; tür ve örneğe göre değişebilir",
+  "weight": "Küçük gövdeli; güvenilir kütle tahmini kaynak kaydına göre girilecek",
+  "summary": "Microraptor, dört kanatlı tüy örtüsüyle tanınan küçük bir dromaeosaurid theropoddur. Jehol fosilleri tüy, uzuv ve kuyruk anatomisinin olağanüstü korunmuş örneklerini içerir.",
+  "ecology": "Erken Kretase kuzeydoğu Çin göl ve orman ekosistemlerinde yaşamıştır. Tüylerin işlevi ve hareket biçimi, fosil anatomisi ve aerodinamik modellemelerle değerlendirilir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek genom verisi değildir.",
+  "scanClues": [
+    "Tüy izleri ve dört uzuvdaki uzun tüyler",
+    "Dromaeosaurid el ve ayak pençeleri",
+    "Jiufotang Formasyonu gölsel şeylleri"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 64,
+    "nutrient": 65,
+    "pace": 74
+  },
+  "referenceSequence": "TACCGATGCTAACGTAGGCTTACA",
+  "baseStats": {
+    "sizeM": 0.8,
+    "weightKg": 1.0,
+    "hp": 36,
+    "speed": 88,
+    "armor": 18,
+    "mobility": 95
+  },
+  "assetId": "MESO-008",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Microraptor and the Jehol Biota",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1871174X1200025X",
+      "field": "Jiufotang Formasyonu ve Erken Kretase"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "microraptor",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

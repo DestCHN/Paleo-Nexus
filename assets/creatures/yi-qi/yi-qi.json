@@ -1,0 +1,92 @@
+{
+  "id": "yi-qi",
+  "name": "Yi qi",
+  "scientificName": "Yi qi",
+  "era": "Mesozoic",
+  "period": "Jura",
+  "gci": 3.5,
+  "stage": "locked",
+  "diet": "Böcekçil / karma",
+  "region": "Çin",
+  "dimensions": "Yaklaşık 60 cm kanat açıklığı",
+  "weight": "Yaklaşık 380 g",
+  "summary": "Uzun bilek elemanı ve zar benzeri kanat yapısıyla dikkat çeken küçük bir theropod. Uçuş veya süzülme biçimi bilimsel yorum gerektirir.",
+  "ecology": "Jura döneminin ağaçlık ortamlarında yaşadığı düşünülür. Zar kanatlarının işlevi, doğrudan gözlenemediği için belirsizdir.",
+  "gciNote": "GCI 3,5: oyun içi karmaşıklık puanı.",
+  "scanClues": [
+    "İnce kemik yapısı ve uzamış bilek elemanı",
+    "Zar benzeri kanat iziyle ilişkilendirilen özellikler",
+    "Jura dönemi tabakası"
+  ],
+  "relatives": [
+    {
+      "id": "chicken",
+      "name": "Evcil tavuk",
+      "scientificName": "Gallus gallus domesticus",
+      "relationship": "Yaşayan kuş karşılaştırma referansı",
+      "cost": 24000,
+      "note": "Kuş anatomisi için referans sağlar; Yi qi’nin kanat yapısının aynı olduğu varsayılmaz."
+    },
+    {
+      "id": "bat",
+      "name": "Büyük kahverengi yarasa",
+      "scientificName": "Eptesicus fuscus",
+      "relationship": "İşlevsel kanat analoğu",
+      "cost": 22000,
+      "note": "Zar kanatlarının biyomekaniğini karşılaştırmak için kullanılır; yarasalar Yi qi’nin yakın akrabası değildir."
+    },
+    {
+      "id": "pigeon",
+      "name": "Kaya güvercini",
+      "scientificName": "Columba livia",
+      "relationship": "Yaşayan kuş referansı",
+      "cost": 17500,
+      "note": "Kanat ve tüy yapısı hakkında yaşayan kuş karşılaştırması sunar; Yi qi'nin membran kanadının eşdeğeri değildir."
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "scientificName": "Dromaius novaehollandiae",
+      "relationship": "Yaşayan kuş / dinozor soy referansı",
+      "cost": 17500,
+      "note": "Kuşların iskelet ve örtü özelliklerini karşılaştırmak için kullanılır; Yi qi'nin doğrudan modeli değildir."
+    },
+    {
+      "id": "crocodile",
+      "name": "Nil timsahı",
+      "scientificName": "Crocodylus niloticus",
+      "relationship": "Geniş arkozor karşılaştırması",
+      "cost": 16500,
+      "note": "Daha geniş arkozor biyolojisi için karşılaştırma sağlar; uçuş veya membran kanadı modellemez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 70,
+    "nutrient": 54,
+    "pace": 74
+  },
+  "referenceSequence": "TACGATCGGCTAACGTAGCTTGCA",
+  "baseStats": {
+    "sizeM": 0.6,
+    "weightKg": 0.38,
+    "hp": 38,
+    "speed": 72,
+    "armor": 18,
+    "mobility": 76
+  },
+  "image": "portrait.webp",
+  "assetId": "MESO-002",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Dinosauria",
+  "catalogVisible": true,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

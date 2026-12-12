@@ -1,0 +1,107 @@
+{
+  "id": "megaloceros",
+  "name": "Dev Geyik",
+  "scientificName": "Megaloceros giganteus",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 2.5,
+  "stage": "available",
+  "diet": "Otçul",
+  "region": "Avrasya",
+  "dimensions": "Yaklaşık 2,1 m omuz yüksekliği",
+  "weight": "Yaklaşık 700 kg; tahminler değişebilir",
+  "summary": "Geniş kürek biçimli boynuzlarıyla tanınan büyük bir geyik. Boynuzların gelişimi, mineral dengesi ve iskelet biyomekaniği simülasyondaki temel değişkenlerdir.",
+  "ecology": "Açık alanlar ve orman kenarlarında yaşamış bir otçuldu. Habitat ve davranışlar bölgeye ve döneme göre değişmiş olabilir.",
+  "gciNote": "GCI 2,5: oyun içinde orta-düşük zorluk bandı. Gerçek bir genom karmaşıklığı ölçümü değildir.",
+  "scanClues": [
+    "Geniş, yassı ve dallanmış boynuz parçaları",
+    "Geyikgillerle uyumlu diş ve eklem biçimleri",
+    "Pleistosen Avrasya tabakasıyla uyum"
+  ],
+  "relatives": [
+    {
+      "id": "fallow-deer",
+      "name": "Alageyik",
+      "scientificName": "Dama dama",
+      "relationship": "Karşılaştırmalı geyikgili referansı",
+      "cost": 19000,
+      "note": "Boynuz büyümesi ve geyikgiller anatomisi için yararlı bir karşılaştırma türüdür; Megaloceros ile birebir aynı soy hattı varsayılmaz."
+    },
+    {
+      "id": "red-deer",
+      "name": "Kızıl geyik",
+      "scientificName": "Cervus elaphus",
+      "relationship": "Karşılaştırmalı geyikgili referansı",
+      "cost": 19000,
+      "note": "Vücut ölçüleri, hareket ve boynuz biyolojisi hakkında karşılaştırmalı veri sağlar."
+    },
+    {
+      "id": "moose",
+      "name": "Sığın",
+      "scientificName": "Alces alces",
+      "relationship": "Yaşayan geyikgili karşılaştırması",
+      "cost": 19500,
+      "note": "Büyük vücut ölçüleri ve boynuz gelişimi açısından karşılaştırma sağlar; Megaloceros ile aynı tür değildir."
+    },
+    {
+      "id": "reindeer",
+      "name": "Ren geyiği",
+      "scientificName": "Rangifer tarandus",
+      "relationship": "Boynuz ve mevsimsel gelişim karşılaştırması",
+      "cost": 19000,
+      "note": "Boynuz gelişimi ve mevsimsel biyolojiye ilişkin karşılaştırmalı gözlemler sunar."
+    },
+    {
+      "id": "roe-deer",
+      "name": "Karaca",
+      "scientificName": "Capreolus capreolus",
+      "relationship": "Yaşayan geyikgili karşılaştırması",
+      "cost": 16500,
+      "note": "Geyikgillerin vücut planı ve hareket özellikleri için ek karşılaştırma sağlar."
+    },
+    {
+      "id": "water-deer",
+      "name": "Su geyiği",
+      "scientificName": "Hydropotes inermis",
+      "relationship": "Karşılaştırmalı cervid referansı",
+      "cost": 17000,
+      "note": "Farklı boynuz morfolojisi ve geyikgili biyolojisi hakkında karşılaştırmalı veri sunar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "medium",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 62,
+    "nutrient": 78,
+    "pace": 48
+  },
+  "referenceSequence": "GATCCGTATACGGTACCTTAGGCA",
+  "baseStats": {
+    "sizeM": 2.1,
+    "weightKg": 700,
+    "hp": 78,
+    "speed": 63,
+    "armor": 37,
+    "mobility": 58
+  },
+  "image": "portrait.webp",
+  "assetId": "CENO-002",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": true,
+  "bibliography": [
+    {
+      "title": "The phylogenetic position of Megaloceros giganteus",
+      "url": "https://www.nature.com/articles/nature04134",
+      "field": "fallow deer yakın yaşayan referansı"
+    }
+  ],
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

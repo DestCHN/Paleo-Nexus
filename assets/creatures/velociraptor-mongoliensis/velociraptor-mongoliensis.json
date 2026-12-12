@@ -1,0 +1,72 @@
+{
+  "name": "Velociraptor mongoliensis",
+  "scientificName": "Velociraptor mongoliensis",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Kampaniyen",
+  "gci": 5.7,
+  "diet": "Etçil",
+  "region": "Gobi Çölü · Moğolistan ve İç Moğolistan, Çin",
+  "dimensions": "Yaklaşık 2 m toplam uzunluk; gövde görece hafif yapılıdır",
+  "weight": "Yaklaşık 15–20 kg tahminleri kullanılır; örnek ve yöntem değiştirir",
+  "summary": "Velociraptor mongoliensis, Gobi Çölü’nün Geç Kretase yataklarından bilinen küçük, tüylü bir dromaeosaurid theropoddur. Ayaktaki geniş orak biçimli ikinci parmak pençesi ve kuş benzeri bilek anatomisi ayırt edicidir.",
+  "ecology": "Kampaniyen dönemde kurak-kumullu ve dönemsel akarsu ortamlarında yaşamıştır. Avlanma davranışına ilişkin yorumlar fosil bulgularının sınırları içinde sunulmalıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik ölçü değildir.",
+  "scanClues": [
+    "Orak biçimli ikinci ayak parmağı pençesi",
+    "Dromaeosaurid kafatası ve bilek kemikleri",
+    "Djadochta / Barun Goyot Gobi tortulları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 64,
+    "nutrient": 72,
+    "pace": 72
+  },
+  "referenceSequence": "GGTACCTTAGCGATACCTGATGCA",
+  "baseStats": {
+    "sizeM": 2.0,
+    "weightKg": 18,
+    "hp": 46,
+    "speed": 84,
+    "armor": 24,
+    "mobility": 92
+  },
+  "assetId": "MESO-014",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Velociraptor mongoliensis · Australian Museum",
+      "url": "https://australian.museum/learn/dinosaurs/fact-sheets/velociraptor-mongoliensis/",
+      "field": "taksonomi, beslenme, Gobi, dönem"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "velociraptor-mongoliensis",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Parasaurolophus cyrtocristatus",
+  "scientificName": "Parasaurolophus cyrtocristatus",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Geç Kampaniyen",
+  "gci": 5.6,
+  "diet": "Otçul",
+  "region": "Fruitland / Kirtland formasyonları · New Mexico, ABD",
+  "dimensions": "Yaklaşık 9–10 m uzunluğa ulaşabilen hadrosaurid",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Parasaurolophus cyrtocristatus, geriye doğru kıvrılan kafatası ibiziyle tanınan bir hadrosauriddir. Yeni kafatası materyali, türün ibizinin biçimi ve taksonomik tanımı hakkındaki yorumları geliştirmiştir.",
+  "ecology": "Geç Kampaniyen New Mexico kıyı ovası ekosistemlerinde yaşamıştır. Fruitland ve Kirtland formasyonlarının sınır yorumları literatürde tartışıldığı için saha bağlamı dikkatle belirtilmelidir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; bilimsel genetik ölçüm değildir.",
+  "scanClues": [
+    "Geriye kıvrılan kafatası ibizi",
+    "Hadrosaurid diş bataryası",
+    "Fruitland–Kirtland geçişindeki fosil yatakları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 57,
+    "nutrient": 84,
+    "pace": 52
+  },
+  "referenceSequence": "GATCCGTACCTTAGCGTACGATCA",
+  "baseStats": {
+    "sizeM": 9.5,
+    "weightKg": 2500,
+    "hp": 76,
+    "speed": 54,
+    "armor": 47,
+    "mobility": 53
+  },
+  "assetId": "MESO-010",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Parasaurolophus cyrtocristatus rediagnosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7842145/",
+      "field": "taksonomi, kafatası, Fruitland/Kirtland stratigrafisi"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "parasaurolophus-cyrtocristatus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Charonosaurus",
+  "scientificName": "Charonosaurus jiayinensis",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Geç Maastrihtiyen",
+  "gci": 5.8,
+  "diet": "Otçul",
+  "region": "Yuliangze Formasyonu · Heilongjiang, Kuzeydoğu Çin",
+  "dimensions": "Büyük lambeosaurine hadrosaur; kesin boy ölçüsü kaynak kaydına göre girilecek",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Charonosaurus jiayinensis, Kuzeydoğu Çin’deki Yuliangze Formasyonu’nun Geç Maastrihtiyen yataklarından tanımlanmış bir lambeosaurine hadrosaurdur. Adı, bilimsel literatürde jiayinensis biçiminde yazılır; görseldeki jiayensis yazımı düzeltilmiştir.",
+  "ecology": "Geç Kretase’nin son döneminde Doğu Asya kıyı ovası ve akarsu çökellerinde yaşamıştır. Kretalı tepe/ibik anatomisi ve hadrosaurid dişleri fosil kaydıyla incelenebilir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik ölçüm değildir.",
+  "scanClues": [
+    "Lambeosaurine kafatası ve ibik bölgesi",
+    "Hadrosaurid diş bataryası",
+    "Yuliangze Formasyonu Maastrihtiyen kemik yatakları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 58,
+    "nutrient": 82,
+    "pace": 50
+  },
+  "referenceSequence": "GCTAACGTACCTTAGGATCGTACA",
+  "baseStats": {
+    "sizeM": 9.0,
+    "weightKg": 3000,
+    "hp": 72,
+    "speed": 50,
+    "armor": 48,
+    "mobility": 47
+  },
+  "assetId": "MESO-007",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Charonosaurus jiayinensis · Yuliangze Formation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1251805000002147",
+      "field": "taksonomi, geç Maastrihtiyen, Yuliangze Formasyonu"
+    }
+  ],
+  "taxonomicCaution": "Tür adı bilimsel literatürde Charonosaurus jiayinensis biçiminde yazılır; kullanıcı görselindeki jiayensis yazımı düzeltilmiştir.",
+  "id": "charonosaurus-jiayinensis",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

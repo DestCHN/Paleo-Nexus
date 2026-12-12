@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://commons.wikimedia.org https://thumb.wikimedia.org https://upload.wikimedia.org; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="theme-color" content="#05070a">
+    <title>Paleo Nexus | Araştırma Enstitüsü</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/theme-9.css">
+    <link rel="stylesheet" href="css/theme-9-1.css">
+    <link rel="stylesheet" href="css/theme-12.css">
+    <link rel="stylesheet" href="css/theme-13.css">
+    <link rel="stylesheet" href="css/theme-14-compact.css">
+    <link rel="stylesheet" href="css/theme-16-2-0-research-complex.css">
+    <link rel="stylesheet" href="css/theme-16-2-1-audio.css">
+    <link rel="stylesheet" href="css/theme-16-2-2-readability.css">
+    <link rel="stylesheet" href="css/theme-16-2-3-clarity.css">
+    <link rel="stylesheet" href="css/theme-16-2-4-full-species-art.css">
+    <link rel="stylesheet" href="css/theme-16-2-5-health-genetics.css">
+    <link rel="stylesheet" href="css/theme-16-3-0-sunum.css">
+    <script src="preview-mock.js"></script>
+    <script src="js/audio-engine.js" defer></script>
+    <script src="js/incubation-reference.js" defer></script>
+    <script src="js/minigames.js" defer></script>
+    <script src="js/tour.js" defer></script>
+    <script src="js/field-events.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <div class="splash" aria-hidden="true"><div class="splash-mark">PN</div><strong>PALEO NEXUS</strong><span>Araştırma Enstitüsü yükleniyor…</span></div>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand-lockup">
+                <div class="brand-mark"><span>P</span><i></i><span>N</span></div>
+                <div class="brand-wordmark"><strong>PALEO NEXUS</strong><span>PALEOBİYOLOJİ ENSTİTÜSÜ</span></div>
+            </div>
+            <section class="researcher-profile-panel" aria-label="Araştırmacı profili">
+                <div class="researcher-profile-head">
+                    <div class="researcher-avatar-large" id="researcher-avatar" data-avatar="cyan">
+                        <img src="assets/ui/researcher-avatar.svg" alt="Araştırmacı avatarı">
+                        <span id="player-initials">EH</span>
+                        <i class="profile-online-dot" title="Yerel profil etkin"></i>
+                    </div>
+                    <div class="researcher-profile-identity">
+                        <span class="profile-panel-kicker">ARAŞTIRMACI PROFİLİ</span>
+                        <strong id="player-username">Emirhan</strong>
+                        <small id="profile-role">Baş araştırmacı</small>
+                        <small class="profile-institute" id="profile-institute">Paleo Nexus Araştırma Enstitüsü</small>
+                    </div>
+                    <button class="profile-edit-button" type="button" data-action="open-profile" title="Profili düzenle" aria-label="Profili düzenle">✎</button>
+                </div>
+                <div class="researcher-profile-stats">
+                    <div><span>SEFER</span><strong id="profile-expeditions">0</strong></div>
+                    <div><span>KEŞİF</span><strong id="profile-discoveries">0</strong></div>
+                    <div><span>SENTEZ</span><strong id="profile-syntheses">0</strong></div>
+                </div>
+                <div class="researcher-xp-block">
+                    <div><span>ARAŞTIRMA DENEYİMİ</span><strong><b id="profile-xp">0</b> XP</strong></div>
+                    <div class="profile-xp-track"><i id="profile-xp-bar" style="width:0%"></i></div>
+                    <small><span id="profile-rank">Aday araştırmacı</span><span>Seviye <b id="lab-level">01</b></span></small>
+                </div>
+            </section>
+            <div class="sidebar-rule"></div>
+            <div class="nav-caption">ARAŞTIRMA AKIŞI</div>
+            <nav class="primary-nav" id="primary-nav" aria-label="Ana gezinme">
+                <button class="nav-item active" data-view="home" aria-current="page"><span class="nav-symbol">⌂</span><span><strong>Ana Sayfa</strong><small>Sıradaki adım ve ilerleme</small></span><i></i></button>
+                <button class="nav-item" data-view="expedition"><span class="nav-symbol">01</span><span><strong>Keşif Seferleri</strong><small>Saha ve numune toplama</small></span><i></i></button>
+                <button class="nav-item" data-view="archive"><span class="nav-symbol">02</span><span><strong>Numune Arşivi</strong><small>Tarama ve tanımlama</small></span><i></i></button>
+                <button class="nav-item" data-view="comparative"><span class="nav-symbol">03</span><span><strong>Referans</strong><small>Akraba kanıtı ve örnek toplama</small></span><i></i></button>
+                <button class="nav-item" data-view="laboratory"><span class="nav-symbol">04</span><span><strong>Laboratuvar</strong><small>Altı araştırma istasyonu</small></span><i></i></button>
+                <button class="nav-item" data-view="genetics"><span class="nav-symbol">05</span><span><strong>DNA / RNA Lab</strong><small>Dizi analizi ve transkripsiyon</small></span><i></i></button>
+                <button class="nav-item" data-view="healthGenetics"><span class="nav-symbol">HG</span><span><strong>Sağlık Genetiği</strong><small>Hastalıklar ve tedavi araştırması</small></span><i></i></button>
+                <button class="nav-item" data-view="incubation"><span class="nav-symbol">06</span><span><strong>Biyoreaktör</strong><small>Gelişim ve final raporu</small></span><i></i></button>
+            </nav>
+            <div class="sidebar-lower">
+                <div class="nav-caption">KAYIT VE REFERANS</div>
+                <button class="nav-item compact" data-view="process"><span class="nav-symbol">⚛</span><span><strong>Bilimsel Süreç</strong><small>Bir canlı nasıl yaratılır?</small></span><i></i></button>
+                <button class="nav-item compact" data-view="minigames"><span class="nav-symbol">▶</span><span><strong>Bilgi Etkinlikleri</strong><small>5 etkinlik · bütçe kazan</small></span><i></i></button>
+                <button class="nav-item compact" data-view="database"><span class="nav-symbol">PP</span><span><strong>PaleoPedia</strong><small>Keşfedilen fosil dosyaları</small></span><i></i></button>
+                <button class="nav-item compact" data-view="zoopedia"><span class="nav-symbol">ZP</span><span><strong>ZooPedia</strong><small>Yaşayan tür referansları</small></span><i></i></button>
+                <button class="nav-item compact" data-view="genomeLibrary"><span class="nav-symbol">GL</span><span><strong>Genom Arşivi</strong><small>DNA ve montaj kayıtları</small></span><i></i></button>
+                <button class="nav-item compact" data-view="logs"><span class="nav-symbol">LOG</span><span><strong>Deney Günlüğü</strong><small>Kalıcı işlem geçmişi</small></span><i></i></button>
+                <button class="nav-item compact reset-nav-item" data-action="open-reset"><span class="nav-symbol">↺</span><span><strong>Temiz başlangıç</strong><small>Kaydı sıfırla ve yeniden başla</small></span><i></i></button>
+                <div class="campaign-card objective-card">
+                    <div class="campaign-card-top"><span>AKTİF HEDEF</span><span class="live-dot"></span></div>
+                    <strong class="objective-title" id="objective-title">İlk keşif</strong>
+                    <p id="objective-description">Bir saha seç ve ilk numuneyi topla.</p>
+                </div>
+            </div>
+
+        </aside>
+        <div class="main-column">
+            <header class="topbar">
+                <div class="page-location"><span>PALEO NEXUS</span><b>/</b><strong id="page-caption">ANA SAYFA</strong></div>
+                <div class="topbar-actions"><span class="simulation-state"><i></i> ÇEVRİMDIŞI SİMÜLASYON</span><button class="button secondary small tour-button" type="button" data-action="start-tour">🎓 Öğretici</button><button class="audio-settings-trigger" type="button" data-action="open-audio-settings" aria-label="Ses ayarlarını aç" title="Ses ayarları">♫ <span>SES</span></button><span class="version-tag">PN / 16.3.0</span></div>
+            </header>
+            <section class="resource-strip" aria-label="Araştırma kaynakları">
+                <div class="resource-summary"><span class="resource-icon budget-icon">$</span><span><small>ARAŞTIRMA BÜTÇESİ</small><strong id="player-budget">$5.000.000</strong></span></div>
+                <div class="resource-separator"></div>
+                <div class="resource-summary"><span class="resource-icon fossil-icon">⌘</span><span><small>İŞLENMEMİŞ NUMUNE</small><strong id="player-fossils">0</strong></span></div>
+                <div class="resource-separator"></div>
+                <div class="resource-summary"><span class="resource-icon dna-icon">⌁</span><span><small>DNA KAYDI</small><strong id="player-dna">0</strong></span></div>
+                <div class="resource-separator"></div>
+                <div class="resource-summary"><span class="resource-icon organism-icon">◈</span><span><small>TAMAMLANAN SENTEZ</small><strong id="player-organisms">0</strong></span></div>
+                <div class="resource-strip-end"><span class="save-status"><i></i> YEREL VERİ BANKASI AKTİF</span></div>
+            </section>
+            <main id="view-root" tabindex="-1"></main>
+            <footer class="app-footer"><span>PALEO NEXUS RESEARCH SYSTEM</span><span>Gösterilen genom, varyasyon ve gelişim sonuçları simülasyon için üretilen sentetik verilerdir.</span></footer>
+        </div>
+    </div>
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+    <div id="overlay-root"></div>
+</body>
+</html>

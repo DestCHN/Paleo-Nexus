@@ -1,0 +1,72 @@
+{
+  "name": "Allosaurus europaeus",
+  "scientificName": "Allosaurus europaeus",
+  "era": "Mesozoic",
+  "period": "Geç Jura (Kimmeridjiyen–Titoniyen)",
+  "gci": 6.8,
+  "diet": "Etçil",
+  "region": "Lourinhã Havzası · Portekiz",
+  "dimensions": "Büyük theropod; örnekler arası ölçü farklılıkları vardır",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Allosaurus europaeus, Portekiz’in Lourinhã Formasyonu’ndan tanımlanan Geç Jura allosaurid theropodudur. 2025 tarihli taksonomik değerlendirme, türün ayırt edici özelliklerini ve geçerliliğini yeniden ele almıştır.",
+  "ecology": "Geç Jura Batı Avrupa karasal ekosistemlerinde yaşamıştır. Avlanma davranışı ve ekolojik etkileşimler doğrudan fosilden gözlenemez.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; bilimsel genom veya üretim olasılığı değildir.",
+  "scanClues": [
+    "Allosaurid kafatası ve diş morfolojisi",
+    "Lourinhã Formasyonu karasal çökelleri",
+    "Theropod uzuv ve omur parçaları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 65,
+    "nutrient": 80,
+    "pace": 60
+  },
+  "referenceSequence": "ATGCGTACCTTAGGCTAACGTTAC",
+  "baseStats": {
+    "sizeM": 8.0,
+    "weightKg": 1800,
+    "hp": 78,
+    "speed": 65,
+    "armor": 43,
+    "mobility": 67
+  },
+  "assetId": "MESO-005",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Allosaurus europaeus revisited (2025)",
+      "url": "https://www.mdpi.com/1424-2818/17/1/29",
+      "field": "taksonomi, Lourinhã Formasyonu, Geç Jura"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "allosaurus-europaeus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

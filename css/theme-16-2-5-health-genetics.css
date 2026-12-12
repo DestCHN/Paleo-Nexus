@@ -1,0 +1,57 @@
+
+/* Paleo Nexus 16.2.6 — Health Genetics module */
+.health-genetics-page { display:flex; flex-direction:column; gap:18px; }
+.health-genetics-intro { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 28px; border:1px solid rgba(60,220,238,.24); border-radius:18px; background:linear-gradient(118deg,rgba(8,28,39,.96),rgba(12,19,31,.96)); box-shadow:0 16px 38px rgba(0,0,0,.18); }
+.health-genetics-intro-copy { max-width:760px; }
+.health-genetics-intro h2 { margin:8px 0 10px; font-size:clamp(22px,2vw,30px); color:#f1f8fb; }
+.health-genetics-intro p { margin:0; max-width:720px; color:#b7cbd4; line-height:1.65; }
+.health-genetics-stat { min-width:120px; display:flex; flex-direction:column; gap:5px; padding:16px; border-left:1px solid rgba(75,218,239,.28); }
+.health-genetics-stat strong { font-size:42px; line-height:1; color:#48d9ee; }
+.health-genetics-stat span { font-size:10px; letter-spacing:.12em; line-height:1.6; color:#9eb6c3; }
+.health-genetics-layout { display:grid; grid-template-columns:minmax(230px, .72fr) minmax(0, 1.65fr); gap:16px; align-items:start; }
+.health-case-selector,.health-case-detail,.health-genetics-workflow,.health-genetics-quiz { border:1px solid rgba(136,170,192,.15); border-radius:16px; background:rgba(12,18,28,.92); overflow:hidden; }
+.health-case-selector { padding:16px 12px; }
+.health-case-selector>.panel-label { padding:0 8px 12px; display:block; }
+.health-case-button { display:flex; width:100%; gap:10px; align-items:center; text-align:left; padding:13px 10px; border:1px solid transparent; border-radius:11px; background:transparent; color:#dbe8ee; cursor:pointer; }
+.health-case-button:hover { background:rgba(53,191,220,.07); border-color:rgba(53,191,220,.2); }
+.health-case-button.active { background:rgba(40,196,222,.11); border-color:rgba(55,213,236,.36); }
+.health-case-index { color:#48d9ee; font-size:11px; font-weight:800; }
+.health-case-button span:nth-child(2) { display:flex; flex-direction:column; gap:4px; flex:1; min-width:0; }
+.health-case-button strong { font-size:13px; color:#f0f7fa; line-height:1.35; }
+.health-case-button small { color:#92aebd; font-size:11px; }
+.health-case-button>b { color:#55d7e9; font-size:20px; }
+.health-case-note { margin:12px 8px 2px; padding-top:12px; border-top:1px solid rgba(136,170,192,.12); color:#829ba9; font-size:11px; line-height:1.6; }
+.health-case-detail { padding:22px 24px; }
+.health-case-heading,.health-workflow-head { display:flex; align-items:flex-start; justify-content:space-between; gap:14px; }
+.health-case-heading h2,.health-workflow-head h2,.health-genetics-quiz h2 { margin:7px 0 0; color:#f1f7fb; font-size:24px; }
+.health-gene-tag { border:1px solid rgba(70,216,235,.28); background:rgba(36,174,207,.09); color:#69e2f2; border-radius:9px; padding:8px 11px; font-size:12px; font-weight:800; white-space:normal; }
+.health-case-meta { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:20px 0; }
+.health-case-meta>div { padding:12px 14px; background:rgba(7,13,22,.7); border-radius:10px; border:1px solid rgba(136,170,192,.11); display:flex; flex-direction:column; gap:6px; }
+.health-case-meta span,.health-case-section>span { font-size:10px; letter-spacing:.1em; color:#6fcfdf; font-weight:800; }
+.health-case-meta strong { font-size:13px; color:#e3edf2; }
+.health-case-section { padding:14px 0; border-top:1px solid rgba(136,170,192,.12); }
+.health-case-section p { margin:7px 0 0; color:#c0d0d9; font-size:13px; line-height:1.7; }
+.health-gene-therapy { border-top-color:rgba(244,157,73,.22); }
+.health-gene-therapy>span { color:#f3ad66; }
+.health-case-learning { margin-top:12px; padding:14px 16px; border-left:3px solid #f29a4c; background:rgba(242,154,76,.07); border-radius:0 10px 10px 0; }
+.health-case-learning strong { font-size:10px; letter-spacing:.1em; color:#f2ad68; }
+.health-case-learning p { margin:6px 0 0; color:#d1dce2; font-size:12px; line-height:1.6; }
+.health-genetics-workflow { padding:22px 24px; }
+.health-workflow-head h2 { font-size:20px; max-width:720px; }
+.health-workflow-steps { display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr; align-items:center; gap:10px; margin:22px 0 16px; }
+.health-workflow-steps>div { min-height:105px; display:flex; flex-direction:column; gap:7px; padding:14px; border:1px solid rgba(136,170,192,.13); background:rgba(5,12,21,.6); border-radius:12px; }
+.health-workflow-steps b { color:#49d8ed; font-size:12px; }
+.health-workflow-steps strong { color:#e7f1f5; font-size:12px; line-height:1.4; }
+.health-workflow-steps small { color:#91a9b7; font-size:10px; line-height:1.5; }
+.health-workflow-steps>i { color:#eea45d; font-style:normal; }
+.health-genetics-guardrail { padding:13px 15px; background:rgba(240,164,75,.07); border:1px solid rgba(240,164,75,.18); border-radius:10px; color:#c9d4dc; font-size:12px; line-height:1.65; }
+.health-genetics-guardrail strong { color:#f2b66e; }
+.health-genetics-quiz { padding:20px 24px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px 20px; align-items:center; }
+.health-genetics-quiz h2 { font-size:19px; }
+.health-genetics-quiz p { color:#b8cbd5; font-size:13px; line-height:1.6; margin:8px 0 0; }
+.health-quiz-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.health-quiz-feedback { grid-column:1/-1; border-radius:9px; padding:10px 13px; font-size:12px; }
+.health-quiz-feedback.success { background:rgba(57,202,145,.09); color:#88e6be; border:1px solid rgba(57,202,145,.2); }
+.health-quiz-feedback.warning { background:rgba(242,166,78,.09); color:#f2c17f; border:1px solid rgba(242,166,78,.2); }
+@media(max-width:1100px) { .health-genetics-layout { grid-template-columns:1fr; } .health-case-selector { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px; } .health-case-selector>.panel-label,.health-case-note { grid-column:1/-1; } .health-workflow-steps { grid-template-columns:1fr 1fr; } .health-workflow-steps>i { display:none; } }
+@media(max-width:700px) { .health-genetics-intro { padding:18px; } .health-genetics-stat { min-width:80px; padding:8px; } .health-genetics-stat strong { font-size:30px; } .health-case-detail,.health-genetics-workflow,.health-genetics-quiz { padding:16px; } .health-genetics-quiz { grid-template-columns:1fr; } .health-case-meta { grid-template-columns:1fr; } .health-case-selector { grid-template-columns:1fr; } }

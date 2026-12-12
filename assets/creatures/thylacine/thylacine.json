@@ -1,0 +1,96 @@
+{
+  "id": "thylacine",
+  "name": "Tazmanya Kaplanı",
+  "scientificName": "Thylacinus cynocephalus",
+  "era": "Cenozoic",
+  "period": "Holosen",
+  "gci": 0.8,
+  "stage": "available",
+  "diet": "Etçil",
+  "region": "Tazmanya ve Avustralya",
+  "dimensions": "Yaklaşık 1,3 m gövde uzunluğu",
+  "weight": "Yaklaşık 25 kg",
+  "summary": "Yakın geçmişte nesli tükenen keseli bir yırtıcı. Tarihsel kayıtlar, müze örnekleri ve genom araştırmaları karşılaştırmalı inceleme için önemli başlangıç verileri sağlar.",
+  "ecology": "Açık ormanlık alanlar ve çalılıklarda yaşadığı; karasal avcı olduğu bilinir. Davranışlarının bazı ayrıntıları tarihsel anlatımlardan çıkarıldığı için belirsizlik içerir.",
+  "gciNote": "Başlangıç senaryosu için düşük kurgusal karmaşıklık puanı. GCI biyolojik olarak kabul görmüş bir ölçüm değildir.",
+  "scanClues": [
+    "Sırt bölgesinde bant benzeri izler",
+    "Keseli memelilere özgü bazı kafatası ölçüleri",
+    "Tarihsel Holosen tabakasıyla uyum"
+  ],
+  "relatives": [
+    {
+      "id": "tasmanian-devil",
+      "name": "Tazmanya canavarı",
+      "scientificName": "Sarcophilus harrisii",
+      "relationship": "Yakın yaşayan karşılaştırma türü",
+      "cost": 18000,
+      "note": "Keseli etçillerin kafatası ve diş özelliklerini karşılaştırmak için kullanılır. Thylacine ile birebir genetik eşdeğer değildir."
+    },
+    {
+      "id": "numbat",
+      "name": "Numbat",
+      "scientificName": "Myrmecobius fasciatus",
+      "relationship": "Karşılaştırmalı keseli referansı",
+      "cost": 16000,
+      "note": "Keseli memeliler arasında vücut planı ve bazı biyolojik özelliklerin karşılaştırılmasına yardımcı olur; doğrudan yakın akraba gibi ele alınmamalıdır."
+    },
+    {
+      "id": "eastern-quoll",
+      "name": "Doğu quollu",
+      "scientificName": "Dasyurus viverrinus",
+      "relationship": "Aynı takımda yaşayan keseli karşılaştırması",
+      "cost": 17500,
+      "note": "Keseli etçillerde vücut oranları, kafatası ve beslenme özellikleri için karşılaştırmalı gözlem sağlar; Tazmanya kaplanının birebir genetik eşdeğeri değildir."
+    },
+    {
+      "id": "spotted-tailed-quoll",
+      "name": "Benekli kuyruklu quoll",
+      "scientificName": "Dasyurus maculatus",
+      "relationship": "Dasyuromorphia karşılaştırması",
+      "cost": 18500,
+      "note": "Yaşayan etçil keseli morfolojisi hakkında veri sunar. Fosil türün davranışını veya genomunu doğrudan belirlemez."
+    },
+    {
+      "id": "fat-tailed-dunnart",
+      "name": "Yağ kuyruklu keseli fare",
+      "scientificName": "Sminthopsis crassicaudata",
+      "relationship": "Küçük keseli biyolojisi karşılaştırması",
+      "cost": 14500,
+      "note": "Keseli gelişimi ve vücut planı için geniş karşılaştırma referansıdır; doğrudan yakın akraba sayılmaz."
+    },
+    {
+      "id": "koala",
+      "name": "Koala",
+      "scientificName": "Phascolarctos cinereus",
+      "relationship": "Geniş keseli gelişim karşılaştırması",
+      "cost": 15500,
+      "note": "Keseli memelilerde doğum sonrası gelişim üzerine genel karşılaştırma sağlar; etçil keseli soyunun doğrudan temsilcisi değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "high"
+  },
+  "incubationProfile": {
+    "thermal": 68,
+    "nutrient": 64,
+    "pace": 55
+  },
+  "referenceSequence": "ACGTGCAATGCTACGTTAGCCGTA",
+  "baseStats": {
+    "sizeM": 1.3,
+    "weightKg": 25,
+    "hp": 72,
+    "speed": 74,
+    "armor": 28,
+    "mobility": 76
+  },
+  "image": "portrait.png",
+  "assetId": "CENO-001",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": false,
+  "archiveNote": "Eski sürüm kayıt uyumluluğu için arşivde tutulur; 16.2 aktif memeli kataloğunda gösterilmez."
+}

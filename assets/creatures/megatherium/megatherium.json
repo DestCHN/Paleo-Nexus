@@ -1,0 +1,96 @@
+{
+  "id": "megatherium",
+  "name": "Dev Yer Tembel Hayvanı",
+  "scientificName": "Megatherium americanum",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 7.5,
+  "stage": "available",
+  "diet": "Otçul",
+  "region": "Güney Amerika",
+  "dimensions": "Dik duruşta yaklaşık 3,5 m; bazı tahminler değişir",
+  "weight": "Yaklaşık 4.000 kg",
+  "summary": "Tonlarca ağırlığa ulaşabilen dev bir yer tembel hayvanı. Kütle, yavaş gelişim ve iskeletin yük taşıma kapasitesi simülasyonda öne çıkar.",
+  "ecology": "Orman kenarları ve çalılıklarda bitkisel kaynaklarla beslenen büyük bir otçuldu. Duruşu ve beslenmesi fosil anatomisi üzerinden yorumlanır.",
+  "gciNote": "GCI 7,5: oyun içinde yüksek zorluk bandı. Gelişim süresi tahmini bir oyun değişkenidir.",
+  "scanClues": [
+    "Büyük, güçlü uzuv kemikleri",
+    "Büyük gövde ve kas bağlantı izleri",
+    "Güney Amerika Pleistosen katmanıyla uyum"
+  ],
+  "relatives": [
+    {
+      "id": "three-toed-sloth",
+      "name": "Üç parmaklı tembel hayvan",
+      "scientificName": "Bradypus variegatus",
+      "relationship": "Yaşayan tembel hayvan karşılaştırması",
+      "cost": 26000,
+      "note": "Tembel hayvanların yaşam biçimi ve bazı anatomik özellikleri için karşılaştırmalı referanstır; dev yer tembel hayvanıyla boyut veya ekoloji bakımından aynı değildir."
+    },
+    {
+      "id": "two-toed-sloth",
+      "name": "İki parmaklı tembel hayvan",
+      "scientificName": "Choloepus hoffmanni",
+      "relationship": "Yaşayan tembel hayvan karşılaştırması",
+      "cost": 26000,
+      "note": "Yaşayan tembel hayvanlardaki hareket ve metabolizma özellikleri için bir karşılaştırma noktası sağlar."
+    },
+    {
+      "id": "giant-anteater",
+      "name": "Dev karıncayiyen",
+      "scientificName": "Myrmecophaga tridactyla",
+      "relationship": "Xenarthra karşılaştırma referansı",
+      "cost": 18500,
+      "note": "Uzuv ve omurga yapısı için daha uzak bir karşılaştırma sağlar; dev yer tembel hayvanının doğrudan akrabası olarak sunulmaz."
+    },
+    {
+      "id": "southern-tamandua",
+      "name": "Güney tamanduası",
+      "scientificName": "Tamandua tetradactyla",
+      "relationship": "Xenarthra karşılaştırma referansı",
+      "cost": 16500,
+      "note": "Uzuv kullanımı ve beslenme anatomisi hakkında karşılaştırmalı veri sunar."
+    },
+    {
+      "id": "nine-banded-armadillo",
+      "name": "Dokuz kuşaklı armadillo",
+      "scientificName": "Dasypus novemcinctus",
+      "relationship": "Geniş Xenarthra referansı",
+      "cost": 17000,
+      "note": "Xenarthra içindeki vücut planı çeşitliliğini karşılaştırmak için kullanılır; tembel hayvanla aynı yaşam biçimine sahip değildir."
+    },
+    {
+      "id": "two-toed-sloth-extra",
+      "name": "Hoffmann'ın iki parmaklı tembel hayvanı",
+      "scientificName": "Choloepus hoffmanni",
+      "relationship": "Yaşayan tembel hayvan referansı",
+      "cost": 18000,
+      "note": "Tembel hayvan grubunda davranış ve metabolik özellikler için ek karşılaştırma sağlar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "low"
+  },
+  "incubationProfile": {
+    "thermal": 64,
+    "nutrient": 94,
+    "pace": 38
+  },
+  "referenceSequence": "ATGCCGATTCGAGTACGGTACCTA",
+  "baseStats": {
+    "sizeM": 3.5,
+    "weightKg": 4000,
+    "hp": 94,
+    "speed": 24,
+    "armor": 56,
+    "mobility": 22
+  },
+  "image": "portrait.png",
+  "assetId": "CENO-005",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": false,
+  "archiveNote": "Eski sürüm kayıt uyumluluğu için arşivde tutulur; 16.2 aktif memeli kataloğunda gösterilmez."
+}

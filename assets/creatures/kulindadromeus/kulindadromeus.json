@@ -1,0 +1,88 @@
+{
+  "id": "kulindadromeus",
+  "name": "Kulindadromeus",
+  "scientificName": "Kulindadromeus zabaikalicus",
+  "era": "Mesozoic",
+  "period": "Jura",
+  "gci": 1.5,
+  "stage": "locked",
+  "diet": "Otçul",
+  "region": "Sibirya",
+  "dimensions": "Yaklaşık 1,15 m uzunluk",
+  "weight": "Yaklaşık 4 kg",
+  "summary": "Küçük otçul bir dinozor. Fosil bulguları pullarla birlikte tüy benzeri örtü yapıları hakkında önemli kanıtlar sunar.",
+  "ecology": "Jura döneminde yaşamış küçük bir otçul dinozordu. Paleoekolojik ayrıntılar fosil kayıtlarının kapsamına bağlıdır.",
+  "gciNote": "GCI 1,5: oyun içi başlangıç karmaşıklık puanı. Mesozoik senaryolar memeli bölümünde ilerleme sağlandıktan sonra açılır.",
+  "scanClues": [
+    "Küçük ornithischian iskelet ölçüleri",
+    "Tüy benzeri örtü yapılarıyla ilişkilendirilen fosil özellikleri",
+    "Jura dönemi tabakası"
+  ],
+  "relatives": [
+    {
+      "id": "chicken",
+      "name": "Evcil tavuk",
+      "scientificName": "Gallus gallus domesticus",
+      "relationship": "Yaşayan kuş karşılaştırma referansı",
+      "cost": 24000,
+      "note": "Kuşlar yaşayan dinozor soyunun üyeleridir; örtü ve iskelet özelliklerinin karşılaştırılmasına yardımcı olabilir."
+    },
+    {
+      "id": "crocodile",
+      "name": "Nil timsahı",
+      "scientificName": "Crocodylus niloticus",
+      "relationship": "Yaşayan arkozor karşılaştırma referansı",
+      "cost": 22000,
+      "note": "Kuşların ve dinozorların daha geniş arkozor bağlamını karşılaştırmak için kullanılır; tüylerin doğrudan modeli değildir."
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "scientificName": "Dromaius novaehollandiae",
+      "relationship": "Yaşayan kuş / dinozor soy referansı",
+      "cost": 19000,
+      "note": "Kuşlar yaşayan dinozor soyunun üyeleridir. Bacak, örtü ve hareket özellikleri karşılaştırılabilir; Kulindadromeus için doğrudan eşdeğer değildir."
+    },
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan theropod soy referansı",
+      "cost": 18500,
+      "note": "İki ayak üzerinde hareket ve iskelet oranları için karşılaştırmalı veri sağlar."
+    },
+    {
+      "id": "cassowary",
+      "name": "Kasuar",
+      "scientificName": "Casuarius casuarius",
+      "relationship": "Yaşayan kuş karşılaştırması",
+      "cost": 18000,
+      "note": "Tüy örtüsü, bacak yapısı ve karasal hareket için karşılaştırma sağlar; fosil türün genetik modeline eşit değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "low",
+    "stability": "high"
+  },
+  "incubationProfile": {
+    "thermal": 72,
+    "nutrient": 50,
+    "pace": 78
+  },
+  "referenceSequence": "CCATGATCGTACGGTATGCACTGA",
+  "baseStats": {
+    "sizeM": 1.15,
+    "weightKg": 4,
+    "hp": 42,
+    "speed": 76,
+    "armor": 21,
+    "mobility": 82
+  },
+  "image": "portrait.png",
+  "assetId": "MESO-001",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Dinosauria",
+  "catalogVisible": false,
+  "archiveReason": "16.2.4: kullanıcı isteğiyle aktif PaleoPedia kataloğundan çıkarıldı; eski kayıtlarla uyumluluk için arşivlendi."
+}

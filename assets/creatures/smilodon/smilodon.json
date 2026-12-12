@@ -1,0 +1,100 @@
+{
+  "id": "smilodon",
+  "name": "Kılıç Dişli Kedi",
+  "scientificName": "Smilodon fatalis",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 6.0,
+  "stage": "available",
+  "diet": "Etçil",
+  "region": "Kuzey ve Orta Amerika",
+  "dimensions": "Yaklaşık 1,75 m gövde uzunluğu",
+  "weight": "Yaklaşık 200 kg; bireyler arası değişkenlik gösterir",
+  "summary": "Güçlü ön uzuvları ve uzun üst köpek dişleriyle bilinen soyu tükenmiş bir machairodont kedigil. Modern kediler karşılaştırmalı referans sağlar, ancak yaşayan hiçbir kedi Smilodonun doğrudan devamı değildir.",
+  "ecology": "Pleistosen faunası içinde büyük otçulları avlayan bir yırtıcıydı. Sosyal davranışları hakkında farklı yorumlar vardır.",
+  "gciNote": "GCI 6,0: oyun içinde ileri zorluk bandı. Yüksek mutasyon riski bir oyun değişkenidir.",
+  "scanClues": [
+    "Uzamış üst köpek dişleri",
+    "Güçlü ön uzuvlarla uyumlu iskelet yapısı",
+    "Amerika Pleistosen fosil yatağı"
+  ],
+  "relatives": [
+    {
+      "id": "lion",
+      "name": "Aslan",
+      "scientificName": "Panthera leo",
+      "relationship": "Karşılaştırmalı büyük kedi referansı",
+      "cost": 24000,
+      "note": "Kas-iskelet yapısı ve büyük kedi fizyolojisi için karşılaştırma sağlar; Smilodonun doğrudan akrabası veya genetik taşıyıcısı olarak sunulmaz."
+    },
+    {
+      "id": "clouded-leopard",
+      "name": "Bulutlu pars",
+      "scientificName": "Neofelis nebulosa",
+      "relationship": "Karşılaştırmalı kedigil referansı",
+      "cost": 22000,
+      "note": "Kedigil anatomisi ve kafatası farklılıkları için karşılaştırma verisi sağlar; yakın akrabalık iddiası değildir."
+    },
+    {
+      "id": "tiger",
+      "name": "Kaplan",
+      "scientificName": "Panthera tigris",
+      "relationship": "Büyük kedigil karşılaştırması",
+      "cost": 23000,
+      "note": "Kas-iskelet yapısı ve büyük kedilerde hareket için karşılaştırma sağlar; Smilodon'un doğrudan atası değildir."
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "scientificName": "Panthera onca",
+      "relationship": "Kafatası ve çene karşılaştırması",
+      "cost": 22000,
+      "note": "Kafatası oranları ve çene biyomekaniği için karşılaştırmalı referans sağlar; kılıç dişlerinin eşdeğeri değildir."
+    },
+    {
+      "id": "puma",
+      "name": "Puma",
+      "scientificName": "Puma concolor",
+      "relationship": "Hareket ve vücut oranları karşılaştırması",
+      "cost": 20500,
+      "note": "Kas-iskelet ve hareket üzerine karşılaştırma sağlar; Smilodon'un doğrudan soy devamı değildir."
+    },
+    {
+      "id": "leopard",
+      "name": "Leopar",
+      "scientificName": "Panthera pardus",
+      "relationship": "Kedigil anatomisi karşılaştırması",
+      "cost": 21500,
+      "note": "Gövde ve kafatası özellikleri için karşılaştırma sağlar; uzamış üst köpek dişlerini temsil etmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "low"
+  },
+  "incubationProfile": {
+    "thermal": 70,
+    "nutrient": 88,
+    "pace": 58
+  },
+  "referenceSequence": "CGTATGACCTGAGCTTACCGATGA",
+  "baseStats": {
+    "sizeM": 1.75,
+    "weightKg": 200,
+    "hp": 83,
+    "speed": 72,
+    "armor": 42,
+    "mobility": 69
+  },
+  "image": "portrait.webp",
+  "assetId": "CENO-004",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": true,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

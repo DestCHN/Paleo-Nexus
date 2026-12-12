@@ -1,0 +1,64 @@
+{
+  "name": "Sinotherium",
+  "scientificName": "Sinotherium lagrelii",
+  "era": "Cenozoic",
+  "period": "Geç Miyosen",
+  "gci": 6.6,
+  "diet": "Otçul",
+  "region": "Linxia Havzası · Kuzeybatı Çin",
+  "dimensions": "Büyük elasmothere gergedan; ölçüler kaynak kaydına göre girilecek",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Sinotherium lagrelii, Geç Miyosen Çin’inden bilinen bir elasmothere gergedandır. Kafatasındaki boynuz çıkıntılarının düzeni, Elasmotherium soyunun evrimini anlamada önem taşır.",
+  "ecology": "Linxia Havzası’nın Geç Miyosen kırmızı killeri ve kurak step ortamlarıyla ilişkilidir. Çevresel yorumlar formasyon ve fosil topluluğu bağlamında değerlendirilmelidir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek genom ölçümü değildir.",
+  "scanClues": [
+    "Alın ve burun bölgesindeki boynuz çıkıntıları",
+    "Gergedangillere özgü azı dişleri",
+    "Linxia Havzası Geç Miyosen killeri"
+  ],
+  "relatives": [
+    {
+      "id": "indian-rhino",
+      "name": "Hint gergedanı",
+      "scientificName": "Rhinoceros unicornis",
+      "relationship": "Yaşayan gergedan ailesi karşılaştırması",
+      "cost": 25000,
+      "note": "Sinotherium’un doğrudan yaşayan devamı değildir. Yaşayan gergedan, kafatası ve büyük otçul fizyolojisi için geniş karşılaştırma sağlar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 50,
+    "nutrient": 85,
+    "pace": 44
+  },
+  "referenceSequence": "GGTACCTAGCTAACGTTAGCGTAC",
+  "baseStats": {
+    "sizeM": 4.5,
+    "weightKg": 2500,
+    "hp": 83,
+    "speed": 38,
+    "armor": 72,
+    "mobility": 35
+  },
+  "assetId": "MAMM-012",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "sinotherium",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

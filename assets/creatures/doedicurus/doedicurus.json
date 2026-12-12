@@ -1,0 +1,93 @@
+{
+  "id": "doedicurus",
+  "name": "Dev Zırhlı Glyptodont",
+  "scientificName": "Doedicurus clavicaudatus",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 4.0,
+  "stage": "available",
+  "diet": "Otçul",
+  "region": "Güney Amerika",
+  "dimensions": "Yaklaşık 3,6 m uzunluk",
+  "weight": "Yaklaşık 1.500 kg",
+  "summary": "Kubbe biçimli kemikli zırhı ve kuyruk ucundaki topuzuyla bilinen büyük bir glyptodont. Koruyucu yapıların simülasyonu, hareket ve ağırlık dengesiyle birlikte değerlendirilir.",
+  "ecology": "Açık alanlarda ve bitki örtüsünün bulunduğu habitatlarda yaşamış otçul bir memeliydi.",
+  "gciNote": "GCI 4,0: oyun içinde orta düzey zorluk. Zırh sentezi yalnızca kurgusal simülasyon mekaniğidir.",
+  "scanClues": [
+    "Kalın kemiksi zırh plakaları",
+    "Topuz biçimli kuyruk ucu parçaları",
+    "Güney Amerika Pleistosen katmanıyla uyum"
+  ],
+  "relatives": [
+    {
+      "id": "nine-banded-armadillo",
+      "name": "Dokuz kuşaklı armadillo",
+      "scientificName": "Dasypus novemcinctus",
+      "relationship": "Yaşayan zırhlı memeli karşılaştırması",
+      "cost": 21000,
+      "note": "Zırh plakaları ve vücut örtüsü hakkında karşılaştırmalı gözlem sağlar; Doedicurusun doğrudan yaşayan eşdeğeri değildir."
+    },
+    {
+      "id": "giant-armadillo",
+      "name": "Dev armadillo",
+      "scientificName": "Priodontes maximus",
+      "relationship": "Yaşayan zırhlı memeli karşılaştırması",
+      "cost": 22000,
+      "note": "Zırh plakaları ve kazıcı uzuvlar için ikinci bir yaşayan karşılaştırma sunar. Doedicurus ile birebir genetik eşdeğer olarak değerlendirilmez."
+    },
+    {
+      "id": "southern-three-banded-armadillo",
+      "name": "Güney üç kuşaklı armadillo",
+      "scientificName": "Tolypeutes matacus",
+      "relationship": "Zırhlı memeli karşılaştırması",
+      "cost": 18500,
+      "note": "Zırh plakaları ve vücut korunması hakkında gözlem sağlar; Doedicurus'un boyutunu veya kuyruk topuzunu birebir modellemez."
+    },
+    {
+      "id": "pink-fairy-armadillo",
+      "name": "Pembe peri armadillosu",
+      "scientificName": "Chlamyphorus truncatus",
+      "relationship": "Armadillo zırhı karşılaştırması",
+      "cost": 17500,
+      "note": "Küçük zırhlı memelilerin yüzey örtüsü ve hareket biçimleri hakkında ek karşılaştırma sağlar."
+    },
+    {
+      "id": "giant-anteater",
+      "name": "Dev karıncayiyen",
+      "scientificName": "Myrmecophaga tridactyla",
+      "relationship": "Geniş Xenarthra karşılaştırması",
+      "cost": 16000,
+      "note": "Xenarthra içindeki vücut ve uzuv yapıları için daha uzak bir karşılaştırma grubudur; zırh benzerliği iddia etmez."
+    },
+    {
+      "id": "three-toed-sloth",
+      "name": "Üç parmaklı tembel hayvan",
+      "scientificName": "Bradypus variegatus",
+      "relationship": "Geniş Xenarthra referansı",
+      "cost": 16000,
+      "note": "Xenarthra çeşitliliğini karşılaştırmaya yardımcı olur; glyptodontların doğrudan yaşayan karşılığı değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 66,
+    "nutrient": 82,
+    "pace": 46
+  },
+  "referenceSequence": "TGCACCTTAGGATCGTACGATGCA",
+  "baseStats": {
+    "sizeM": 3.6,
+    "weightKg": 1500,
+    "hp": 88,
+    "speed": 38,
+    "armor": 92,
+    "mobility": 34
+  },
+  "image": "portrait.png",
+  "assetId": "CENO-003",
+  "referenceTargetCount": 2
+}

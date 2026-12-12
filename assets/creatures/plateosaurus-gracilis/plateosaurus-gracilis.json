@@ -1,0 +1,72 @@
+{
+  "name": "Plateosaurus gracilis",
+  "scientificName": "Plateosaurus gracilis",
+  "era": "Mesozoic",
+  "period": "Geç Triyas · Noriyen",
+  "gci": 5.2,
+  "diet": "Otçul",
+  "region": "Almanya · Löwenstein Formasyonu ve ilişkili Avrupa yatakları",
+  "dimensions": "Orta-büyük sauropodomorph; ölçüler taksonomik yoruma göre değişir",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Plateosaurus gracilis, Geç Triyas Avrupa sauropodomorphları arasında kullanılan bir tür adıdır. Türün sınıflandırması tarih boyunca Sellosaurus gracilis ve Plateosaurus kombinasyonlarıyla tartışılmıştır; bu dosya taksonomik notu açıkça korur.",
+  "ecology": "Noriyen döneminde Avrupa’nın karasal taşkın ovası ve yarı kurak ortamlarında yaşamıştır. Diş ve uzuv anatomisi bitkisel beslenme ve hareket üzerine karşılaştırma sağlar.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik değer değildir.",
+  "scanClues": [
+    "Uzun boyun ve kuyruk omurları",
+    "Sauropodomorph el ve ayak kemikleri",
+    "Norian yaşlı Avrupa kırmızı yatakları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 55,
+    "nutrient": 76,
+    "pace": 56
+  },
+  "referenceSequence": "CTAGATCGGTACTAACGGTTCGAT",
+  "baseStats": {
+    "sizeM": 6.5,
+    "weightKg": 900,
+    "hp": 68,
+    "speed": 55,
+    "armor": 35,
+    "mobility": 57
+  },
+  "assetId": "MESO-011",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Plateosaurus gracilis taxonomy · Palaeontology Association",
+      "url": "https://palass.org/publications/palaeontology-journal/archive/46/2/article_pp317-337",
+      "field": "taksonomik yorum ve Noriyen Almanya"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "plateosaurus-gracilis",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

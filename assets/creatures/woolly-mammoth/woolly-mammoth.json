@@ -1,0 +1,100 @@
+{
+  "id": "woolly-mammoth",
+  "name": "Yünlü Mamut",
+  "scientificName": "Mammuthus primigenius",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 9.0,
+  "stage": "available",
+  "diet": "Otçul",
+  "region": "Kuzey Avrasya ve Kuzey Amerika",
+  "dimensions": "Yaklaşık 3 m omuz yüksekliği",
+  "weight": "Yaklaşık 6.000 kg",
+  "summary": "Soğuk iklime uyumlu kürk, yağ dokusu ve kıvrık fildişleriyle tanınan buzul çağı fili. Asya fili, yaşayan en yakın karşılaştırma türlerinden biridir; tek bir yüzdeyle tanımlanan genetik eşitlik doğru bir özet değildir.",
+  "ecology": "Soğuk bozkır ve tundra ortamlarında sürüler hâlinde yaşadığı, bitkisel materyalle beslendiği düşünülür.",
+  "gciNote": "GCI 9,0: oyun içindeki en yüksek zorluk düzeylerinden biri. Bu değer bilimsel bir genom ölçümü değildir.",
+  "scanClues": [
+    "Büyük azı dişlerinde lamelli yapı",
+    "Kıvrımlı fildişi parçaları",
+    "Soğuk çevre koşullarıyla ilişkili korunmuş kalıntı olasılığı"
+  ],
+  "relatives": [
+    {
+      "id": "asian-elephant",
+      "name": "Asya fili",
+      "scientificName": "Elephas maximus",
+      "relationship": "En yakın yaşayan karşılaştırma türü",
+      "cost": 30000,
+      "note": "Fil anatomisi ve yaşayan fil biyolojisi için önemli karşılaştırmalı referanstır. Simülasyonda mamut genomunun tamamının yerine geçmez."
+    },
+    {
+      "id": "african-elephant",
+      "name": "Afrika fili",
+      "scientificName": "Loxodonta africana",
+      "relationship": "Daha uzak yaşayan fil karşılaştırması",
+      "cost": 28000,
+      "note": "Filgiller ailesi içinde daha geniş anatomik ve fizyolojik karşılaştırma sağlar. Yünlü mamut için Asya fili kadar yakın bir yaşayan referans değildir ve mamut genomunun yerine geçmez."
+    },
+    {
+      "id": "african-forest-elephant",
+      "name": "Afrika orman fili",
+      "scientificName": "Loxodonta cyclotis",
+      "relationship": "Yaşayan fil karşılaştırması",
+      "cost": 23500,
+      "note": "Filgillerin ekoloji ve vücut özellikleri için karşılaştırma sağlar; mamutun doğrudan genetik eşdeğeri değildir."
+    },
+    {
+      "id": "african-savanna-elephant",
+      "name": "Afrika savan fili",
+      "scientificName": "Loxodonta africana",
+      "relationship": "Yaşayan fil karşılaştırması",
+      "cost": 23500,
+      "note": "Vücut ölçüleri, kaynak gereksinimi ve fil biyolojisi için karşılaştırmalı veri sağlar."
+    },
+    {
+      "id": "sumatran-elephant",
+      "name": "Sumatra fili",
+      "scientificName": "Elephas maximus sumatranus",
+      "relationship": "Asya fili alt türü karşılaştırması",
+      "cost": 22000,
+      "note": "Asya fili içindeki çeşitliliği göstermek için kullanılır; bağımsız tür olarak sınıflandırılması her kaynakta aynı değildir."
+    },
+    {
+      "id": "african-elephant-calf",
+      "name": "Afrika fili yavrusu",
+      "scientificName": "Loxodonta africana · juvenil",
+      "relationship": "Fil gelişim evresi karşılaştırması",
+      "cost": 20000,
+      "note": "Yavru gelişimi ve vücut oranlarındaki yaşa bağlı değişimleri gösteren karşılaştırma kaydıdır; mamut embriyonik gelişimini belirlemez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "medium",
+    "stability": "high"
+  },
+  "incubationProfile": {
+    "thermal": 42,
+    "nutrient": 96,
+    "pace": 42
+  },
+  "referenceSequence": "GCTAGTCCATGACGTATCGGATCA",
+  "baseStats": {
+    "sizeM": 3.0,
+    "weightKg": 6000,
+    "hp": 98,
+    "speed": 30,
+    "armor": 70,
+    "mobility": 26
+  },
+  "image": "portrait.webp",
+  "assetId": "CENO-006",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": true,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

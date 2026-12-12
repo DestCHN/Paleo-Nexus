@@ -1,0 +1,64 @@
+{
+  "name": "Peltephilus",
+  "scientificName": "Peltephilus ferox",
+  "era": "Cenozoic",
+  "period": "Geç Oligosen–Orta Miyosen",
+  "gci": 5.4,
+  "diet": "Diyet yorumu belirsiz · bitkisel ağırlıklı karşılaştırma",
+  "region": "Patagonya · Arjantin ve çevresi",
+  "dimensions": "Orta boy zırhlı xenarthran; ölçü kaynağı bekleniyor",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Peltephilus ferox, baş bölgesindeki boynuz benzeri osteodermleri ve zırhlı gövdesiyle tanınan soyu tükenmiş bir peltephilid xenarthrandır. Modern armadillolarla aynı geniş cingulata grubundadır; birebir yaşayan karşılığı yoktur.",
+  "ecology": "Geç Oligosen–Miyosen Patagonya fosil topluluklarında kaydedilmiştir. Beslenme biçimi diş ve çene yapısından yorumlanır; kesin diyet kaydı olarak sunulmamalıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; bilimsel bir biyometri değildir.",
+  "scanClues": [
+    "Zırhı oluşturan osteoderm parçaları",
+    "Boynuz benzeri kafatası çıkıntıları",
+    "Patagonya Oligosen–Miyosen tabakaları"
+  ],
+  "relatives": [
+    {
+      "id": "nine-banded-armadillo",
+      "name": "Dokuz kuşaklı armadillo",
+      "scientificName": "Dasypus novemcinctus",
+      "relationship": "Cingulata için yaşayan karşılaştırma grubu",
+      "cost": 21000,
+      "note": "Peltephilus ile aynı aile değildir. Modern armadillo, zırh ve cingulata vücut planı için geniş bir yaşayan karşılaştırmadır."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 58,
+    "nutrient": 72,
+    "pace": 50
+  },
+  "referenceSequence": "AGCTTACCGGATACGTTACCGTAA",
+  "baseStats": {
+    "sizeM": 1.0,
+    "weightKg": 45,
+    "hp": 52,
+    "speed": 45,
+    "armor": 85,
+    "mobility": 40
+  },
+  "assetId": "MAMM-011",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "peltephilus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

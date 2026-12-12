@@ -1,0 +1,72 @@
+{
+  "name": "Spinosaurus aegyptiacus",
+  "scientificName": "Spinosaurus aegyptiacus",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Senomaniyen",
+  "gci": 9.0,
+  "diet": "Balık ağırlıklı etçil",
+  "region": "Bahariya Formasyonu · Mısır",
+  "dimensions": "Çok büyük theropod; uzunluk tahminleri yeni bulgularla değişir",
+  "weight": "Kütle tahmini tartışmalıdır; kaynak doğrulaması bekleniyor",
+  "summary": "Spinosaurus aegyptiacus, Mısır’daki Bahariya Formasyonu’ndan tanımlanmış spinosaurid theropoddur. Uzamış çenesi, konik dişleri ve sırt omurlarındaki uzun nöral çıkıntıları temel anatomik kanıtlardır.",
+  "ecology": "Senomaniyen Kuzey Afrika’da nehir ve delta sistemleriyle ilişkilidir. Balık ağırlıklı beslenme güçlü bir hipotezdir; yarı sucul yaşamın ayrıntıları hâlâ bilimsel tartışma konusudur.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek genom karmaşıklığı değildir.",
+  "scanClues": [
+    "Uzamış dar çene ve konik dişler",
+    "Sırt omurlarında uzun nöral çıkıntılar",
+    "Bahariya Formasyonu Senomaniyen katmanları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "low"
+  },
+  "incubationProfile": {
+    "thermal": 68,
+    "nutrient": 90,
+    "pace": 43
+  },
+  "referenceSequence": "TTCGATACCGGTAGCTAACGTTGA",
+  "baseStats": {
+    "sizeM": 14.0,
+    "weightKg": 7000,
+    "hp": 98,
+    "speed": 48,
+    "armor": 52,
+    "mobility": 42
+  },
+  "assetId": "MESO-012",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Spinosaurus aegyptiacus and the Bahariya Formation",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/77059090/77058245._PFV._Brusatte.pdf",
+      "field": "Bahariya Formasyonu, Mısır, Senomaniyen"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "spinosaurus-aegyptiacus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

@@ -1,0 +1,84 @@
+/* Paleo Nexus 16.2.4 — Full-frame PaleoPedia artwork */
+#view-root .paleo-dossier-card {
+  grid-template-columns: minmax(270px, .88fr) minmax(0, 1.12fr) !important;
+  min-height: 280px !important;
+  align-items: stretch !important;
+}
+#view-root .paleo-dossier-art {
+  position: relative !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  background: #080c12 !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art {
+  position: relative !important;
+  inset: auto !important;
+  display: grid !important;
+  grid-template-rows: minmax(0, 1fr) auto !important;
+  place-items: stretch !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 280px !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #080c12 !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art::before,
+#view-root .paleo-dossier-art .paleo-fullplate-art::after { display: none !important; }
+#view-root .paleo-dossier-art .paleo-fullplate-art > img {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 2 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  filter: none !important;
+  background: #080c12 !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art > .art-placeholder {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  display: grid !important;
+  place-items: center !important;
+  min-height: 0 !important;
+  background: #080c12 !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art > .species-image-caption {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 4 !important;
+  display: flex !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 7px 10px !important;
+  border: 0 !important;
+  border-top: 1px solid #263b49 !important;
+  border-radius: 0 !important;
+  background: #0b141d !important;
+  backdrop-filter: none !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art > .species-image-caption strong {
+  color: #f4f8fb !important;
+  font-size: 12px !important;
+  white-space: normal !important;
+}
+#view-root .paleo-dossier-art .paleo-fullplate-art > .species-image-caption span { font-size: 9px !important; }
+#view-root .paleo-dossier-body { min-width: 0 !important; }
+@media (max-width: 980px) {
+  #view-root .paleo-dossier-card { grid-template-columns: minmax(220px, .85fr) minmax(0, 1.15fr) !important; }
+  #view-root .paleo-dossier-art .paleo-fullplate-art { min-height: 230px !important; }
+}
+@media (max-width: 700px) {
+  #view-root .paleo-dossier-grid { grid-template-columns: 1fr !important; }
+  #view-root .paleo-dossier-card { grid-template-columns: 1fr !important; }
+  #view-root .paleo-dossier-art .paleo-fullplate-art { min-height: 0 !important; aspect-ratio: 1.9 / 1 !important; }
+}

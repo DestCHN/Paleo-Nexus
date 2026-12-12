@@ -1,0 +1,92 @@
+{
+  "id": "pachyrhinosaurus",
+  "name": "Pachyrhinosaurus",
+  "scientificName": "Pachyrhinosaurus canadensis",
+  "era": "Mesozoic",
+  "period": "Geç Kretase",
+  "gci": 7.0,
+  "stage": "locked",
+  "diet": "Otçul",
+  "region": "Batı Kuzey Amerika",
+  "dimensions": "Yaklaşık 5–6 m uzunluk",
+  "weight": "Yaklaşık 2–4 ton; tahminler değişebilir",
+  "summary": "Centrosaurine ceratopsid bir dinozor. Burun bölgesindeki kalınlaşmış kemiksi çıkıntı (boss), onu belirgin kılan özelliklerden biridir.",
+  "ecology": "Geç Kretase döneminde Kuzey Amerika’da yaşamış bir otçuldu. Sürü davranışı hakkındaki çıkarımlar fosil kanıtlarıyla değerlendirilmelidir.",
+  "gciNote": "GCI 7,0: oyun içi yüksek zorluk puanı.",
+  "scanClues": [
+    "Burun bölgesinde kalınlaşmış kemiksi çıkıntı",
+    "Ceratopsid kafatası ve boyun fırfırı parçaları",
+    "Geç Kretase Batı Kuzey Amerika tabakası"
+  ],
+  "relatives": [
+    {
+      "id": "chicken",
+      "name": "Evcil tavuk",
+      "scientificName": "Gallus gallus domesticus",
+      "relationship": "Yaşayan dinozor karşılaştırma referansı",
+      "cost": 26000,
+      "note": "Kuşlar yaşayan dinozor soyunun üyeleridir ancak Pachyrhinosaurus için birebir genetik model değildir."
+    },
+    {
+      "id": "crocodile",
+      "name": "Nil timsahı",
+      "scientificName": "Crocodylus niloticus",
+      "relationship": "Yaşayan arkozor karşılaştırma referansı",
+      "cost": 24000,
+      "note": "Daha geniş arkozor karşılaştırması sağlar; doğrudan yakın akraba gibi kullanılmaz."
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "scientificName": "Dromaius novaehollandiae",
+      "relationship": "Yaşayan dinozor soy referansı",
+      "cost": 18500,
+      "note": "Kuşlar yaşayan dinozor soyunun üyeleridir; iskelet ve hareket karşılaştırması sağlar ama ceratopsid anatomisini doğrudan temsil etmez."
+    },
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan kuş referansı",
+      "cost": 18500,
+      "note": "İki ayaklı hareket ve iskelet ölçülerinin karşılaştırılmasına yardımcı olur; burun kemiksi çıkıntısını modellemez."
+    },
+    {
+      "id": "cassowary",
+      "name": "Kasuar",
+      "scientificName": "Casuarius casuarius",
+      "relationship": "Yaşayan kuş / dinozor soy referansı",
+      "cost": 18000,
+      "note": "Yaşayan kuşların hareket ve vücut örtüsü için karşılaştırma sağlar; Pachyrhinosaurus'un yakın yaşayan eşdeğeri değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "medium",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 68,
+    "nutrient": 84,
+    "pace": 46
+  },
+  "referenceSequence": "ACGTTGCACTAGGCTATCGACGTA",
+  "baseStats": {
+    "sizeM": 6,
+    "weightKg": 3000,
+    "hp": 86,
+    "speed": 42,
+    "armor": 78,
+    "mobility": 39
+  },
+  "image": "portrait.webp",
+  "assetId": "MESO-003",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Dinosauria",
+  "catalogVisible": true,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

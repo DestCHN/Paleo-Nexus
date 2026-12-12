@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 6,
+  "director_id": "Araştırmacı",
+  "profileRole": "Baş araştırmacı",
+  "profileInstitute": "Paleo Nexus Araştırma Enstitüsü",
+  "budget": 5000000,
+  "lab_level": 1,
+  "completed_expeditions": 0,
+  "completed_incubations": 0,
+  "completed_syntheses": 0,
+  "unlocked_genomes": [],
+  "inventory": {
+    "fossil_fragments": 0,
+    "raw_dna": 0
+  },
+  "specimens": [],
+  "dnaSamples": [],
+  "researchedRelatives": [],
+  "referenceSamples": [],
+  "comparativeProfiles": {},
+  "genomeAssemblies": [],
+  "activeIncubation": null,
+  "incubationHistory": [],
+  "createdOrganisms": [],
+  "expeditionHistory": [],
+  "researchLog": []
+}

@@ -1,0 +1,35 @@
+{
+  "name": "paleo-nexus",
+  "version": "16.3.0",
+  "description": "Paleo Nexus 16.3.0: paleobiology research simulation with guided home page, tutorial tour, health-genetics module and mini games.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "build": "electron-builder --win"
+  },
+  "author": "Emirhan",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^44.2.0",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.paleonexus.research",
+    "productName": "Paleo Nexus",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "game-engine.js",
+      "index.html",
+      "css/**/*",
+      "js/**/*",
+      "assets/**/*",
+      "player_data.json",
+      "README.md"
+    ]
+  }
+}

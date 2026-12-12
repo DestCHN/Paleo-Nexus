@@ -1,0 +1,64 @@
+{
+  "name": "Paraceratherium",
+  "scientificName": "Paraceratherium bugtiense",
+  "era": "Cenozoic",
+  "period": "Geç Oligosen",
+  "gci": 9.0,
+  "diet": "Otçul",
+  "region": "Bugti Tepeleri · Belucistan, Pakistan",
+  "dimensions": "Çok büyük indrikoter; omuz yüksekliği ve uzunluk tahminleri kaynaklara göre değişir",
+  "weight": "Çok tonlu kütle tahminleri belirsizdir; kaynak girişi bekleniyor",
+  "summary": "Paraceratherium bugtiense, şimdiye kadar yaşamış en büyük kara memelileri arasında sayılan dev bir rhinocerotoiddir. Bugti Tepeleri’nden gelen diş, kafatası ve uzuv kalıntıları türün tanımlanmasında temel kanıttır.",
+  "ecology": "Oligosen Güney Asya karasal ortamlarıyla ilişkilidir. Bitki örtüsü, habitat ve vücut kütlesi yorumları formasyon ve izotop verileriyle birlikte ele alınmalıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik karmaşıklık veya diriltme olasılığı değildir.",
+  "scanClues": [
+    "Çok büyük rhinocerotoid uzuv kemikleri",
+    "Geniş azı dişleri ve çene parçaları",
+    "Bugti Tepeleri Oligosen tortulları"
+  ],
+  "relatives": [
+    {
+      "id": "white-rhino",
+      "name": "Beyaz gergedan",
+      "scientificName": "Ceratotherium simum",
+      "relationship": "Yaşayan Rhinocerotoidea karşılaştırması",
+      "cost": 29000,
+      "note": "Paraceratherium ile aynı cins veya doğrudan yakın yaşayan tür değildir. Yaşayan gergedanlar, rhinocerotoid iskelet planı için geniş karşılaştırma sunar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 45,
+    "nutrient": 96,
+    "pace": 38
+  },
+  "referenceSequence": "TACGGTACCTAGGCTAACGTTCGA",
+  "baseStats": {
+    "sizeM": 7.0,
+    "weightKg": 12000,
+    "hp": 100,
+    "speed": 28,
+    "armor": 70,
+    "mobility": 25
+  },
+  "assetId": "MAMM-010",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "paraceratherium",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

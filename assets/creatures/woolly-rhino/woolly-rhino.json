@@ -1,0 +1,91 @@
+{
+  "id": "woolly-rhino",
+  "name": "Yünlü Gergedan",
+  "scientificName": "Coelodonta antiquitatis",
+  "era": "Cenozoic",
+  "period": "Geç Pleistosen",
+  "gci": 4.5,
+  "stage": "available",
+  "diet": "Otçul",
+  "region": "Kuzey Avrasya ve Doğu Asya",
+  "dimensions": "Yaklaşık 3,2–3,8 m uzunluk; omuz yüksekliği örneğe göre değişir",
+  "weight": "Yaklaşık 1.800–2.700 kg; rekonstrüksiyon ve örneğe göre değişebilir",
+  "summary": "Soğuk step-tundra ortamlarıyla ilişkili, kalın kıllı örtüsü ve önde daha uzun iki burun boynuzuyla tanınan Pleistosen gergedanı. Kafatası, boynuz tabanları ve yüksek taçlı yanak dişleri temel anatomik kanıt alanlarıdır.",
+  "ecology": "Kuzey Avrasya'nın mamut-bozkırı olarak adlandırılan soğuk ve açık peyzajlarında yaşamıştır. Diş ve izotop çalışmaları, otların baskın olduğu bir beslenmeyi destekler; bölgesel ve mevsimsel farklılıklar bulunabilir.",
+  "gciNote": "GCI 4,5: Paleo Nexus'a ait kurgusal oyun zorluk puanıdır; genom karmaşıklığı veya diriltilebilirlik ölçümü değildir.",
+  "scanClues": [
+    "İki boynuzun tabanını taşıyan uzun ve sağlam burun-kafatası bölgesi",
+    "Otlamaya uyumlu yüksek taçlı yanak dişleri ve aşınma yüzeyleri",
+    "Kuzey Avrasya Geç Pleistosen soğuk-step katmanıyla uyumlu fosil bağlamı"
+  ],
+  "relatives": [
+    {
+      "id": "sumatran-rhino",
+      "name": "Sumatra gergedanı",
+      "scientificName": "Dicerorhinus sumatrensis",
+      "relationship": "Yakın yaşayan filogenetik karşılaştırma referansı",
+      "cost": 28000,
+      "note": "Mitokondriyal DNA çalışmaları Coelodonta ile Dicerorhinus arasında yakın bir ilişki önermiştir. Bu, yaşayan türün doğrudan ata veya yünlü gergedanın genetik kopyası olduğu anlamına gelmez."
+    },
+    {
+      "id": "indian-rhino",
+      "name": "Hint gergedanı",
+      "scientificName": "Rhinoceros unicornis",
+      "relationship": "Yaşayan Rhinoceros cinsi karşılaştırması",
+      "cost": 25000,
+      "note": "Boynuz, deri ve büyük otçul fizyolojisi için karşılaştırma sağlar; filogenetik yakınlığı Sumatra gergedanıyla aynı düzeyde varsayılmamalıdır."
+    },
+    {
+      "id": "white-rhino",
+      "name": "Beyaz gergedan",
+      "scientificName": "Ceratotherium simum",
+      "relationship": "Açık alan otlayıcısı karşılaştırması",
+      "cost": 24000,
+      "note": "Otlayıcı beslenme, baş-gövde oranları ve açık habitat kullanımı için ekolojik karşılaştırma sunar; doğrudan yakın akraba değildir."
+    },
+    {
+      "id": "black-rhino",
+      "name": "Siyah gergedan",
+      "scientificName": "Diceros bicornis",
+      "relationship": "Yaşayan gergedan ailesi karşılaştırması",
+      "cost": 22000,
+      "note": "Gergedan anatomisi ve boynuz taşıyan kafatası yapısı için geniş aile karşılaştırması sağlar; yünlü gergedanın birebir modeli değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 38,
+    "nutrient": 82,
+    "pace": 48
+  },
+  "referenceSequence": "GACCTTAGCGTACGATTCGAGTCA",
+  "baseStats": {
+    "sizeM": 3.5,
+    "weightKg": 2300,
+    "hp": 86,
+    "speed": 34,
+    "armor": 76,
+    "mobility": 32
+  },
+  "image": "portrait.webp",
+  "assetId": "CENO-003",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Mammalia",
+  "catalogVisible": true,
+  "bibliography": [
+    {
+      "title": "Ancient DNA analysis reveals woolly rhino evolutionary relationships",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12927133/",
+      "field": "Coelodonta ve Dicerorhinus ilişkisi"
+    }
+  ],
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

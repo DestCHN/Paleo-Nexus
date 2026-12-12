@@ -1,0 +1,289 @@
+/* 16.1.7 — Unified compact research interface.
+   Density is reduced without shrinking scientific copy below a comfortable reading size.
+   The page viewport scrolls independently; dialogs keep fixed headers and bounded content. */
+:root {
+  --pn-density-gap: 10px;
+  --pn-density-pad: 12px;
+  --pn-density-radius: 10px;
+}
+
+html, body { min-width: 980px !important; min-height: 0 !important; }
+body { font-size: 12px !important; line-height: 1.45 !important; }
+.app-shell { min-height: 0 !important; height: 100dvh !important; }
+.sidebar {
+  flex: 0 0 218px !important;
+  width: 218px !important;
+  min-width: 218px !important;
+  padding: 15px 11px 10px !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+}
+.brand-lockup { gap: 9px !important; padding: 0 5px 12px !important; }
+.brand-mark { width: 36px !important; height: 36px !important; border-radius: 9px !important; font-size: 13px !important; }
+.brand-mark i { left: 17px !important; }
+.brand-wordmark strong { font-size: 12px !important; letter-spacing: .1em !important; }
+.brand-wordmark span { font-size: 7px !important; letter-spacing: .08em !important; }
+.researcher-profile-panel { margin: 0 2px 12px !important; padding: 9px !important; border-radius: 10px !important; }
+.researcher-profile-head { grid-template-columns: 42px minmax(0,1fr) 24px !important; gap: 7px !important; }
+.researcher-avatar-large { width: 42px !important; height: 42px !important; border-radius: 9px !important; }
+.researcher-profile-identity { gap: 2px !important; }
+.researcher-profile-identity > strong { font-size: 11px !important; }
+.researcher-profile-identity > small { font-size: 8px !important; }
+.researcher-profile-identity .profile-institute { font-size: 7px !important; }
+.researcher-profile-head .profile-edit-button { width: 23px !important; height: 23px !important; }
+.researcher-profile-stats { gap: 4px !important; margin-top: 8px !important; }
+.researcher-profile-stats > div { padding: 5px !important; }
+.researcher-profile-stats strong { font-size: 12px !important; }
+.researcher-xp-block { margin-top: 7px !important; }
+.sidebar-rule { margin: 0 5px 11px !important; }
+.nav-caption { padding: 0 8px 6px !important; font-size: 8px !important; }
+.primary-nav, .sidebar-lower { gap: 3px !important; }
+.nav-item { min-height: 43px !important; gap: 8px !important; padding: 6px 7px !important; border-radius: 8px !important; }
+.nav-item strong { font-size: 10px !important; }
+.nav-item small { font-size: 8px !important; margin-top: 1px !important; }
+.nav-symbol { flex-basis: 26px !important; width: 26px !important; height: 26px !important; border-radius: 7px !important; font-size: 8px !important; }
+.nav-item.compact { min-height: 37px !important; }
+.nav-item.compact .nav-symbol { flex-basis: 24px !important; width: 24px !important; height: 24px !important; }
+.sidebar-lower { margin-top: 13px !important; }
+.campaign-card { margin: 10px 2px 0 !important; padding: 9px !important; border-radius: 8px !important; }
+.campaign-card p { font-size: 8px !important; line-height: 1.4 !important; }
+
+.main-column { min-height: 0 !important; }
+.topbar { flex: 0 0 44px !important; min-height: 44px !important; padding: 0 18px !important; }
+.topbar-actions { gap: 7px !important; }
+.simulation-state { padding: 5px 8px !important; font-size: 7px !important; }
+.version-tag { font-size: 7px !important; }
+.resource-strip { flex: 0 0 55px !important; min-height: 55px !important; gap: 13px !important; padding: 6px 18px !important; }
+.resource-summary { min-width: 105px !important; gap: 7px !important; }
+.resource-icon { flex-basis: 27px !important; width: 27px !important; height: 27px !important; border-radius: 7px !important; font-size: 14px !important; }
+.resource-summary small { font-size: 6.5px !important; letter-spacing: .07em !important; }
+.resource-summary strong { font-size: 12px !important; }
+.resource-separator { height: 24px !important; }
+.save-status { font-size: 7px !important; }
+#view-root {
+  min-height: 0 !important;
+  padding: 15px 18px 18px !important;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.page-shell { max-width: 1680px !important; }
+.page-heading { gap: 14px !important; margin-bottom: 13px !important; align-items: center !important; }
+.page-heading h1 { margin: 5px 0 4px !important; font-size: clamp(20px,1.65vw,27px) !important; line-height: 1.12 !important; }
+.page-heading p { max-width: 780px !important; font-size: 10px !important; line-height: 1.5 !important; }
+.page-heading .eyebrow, .eyebrow { font-size: 7.5px !important; letter-spacing: .11em !important; }
+.heading-aside { padding: 7px 9px !important; }
+.heading-aside strong { font-size: 11px !important; }
+.section-row { gap: 9px !important; margin: 14px 0 8px !important; }
+.section-row h2 { font-size: 15px !important; }
+.section-row p { font-size: 9px !important; line-height: 1.45 !important; }
+.panel-header { gap: 10px !important; padding: 10px 12px !important; }
+.panel-header h2, .content-panel h2 { font-size: 15px !important; line-height: 1.2 !important; }
+.panel-header h3, .content-panel h3 { font-size: 12px !important; }
+.panel-header p { margin-top: 3px !important; font-size: 9px !important; line-height: 1.45 !important; }
+.panel-body { padding: 12px !important; }
+.content-panel, .metric-card, .metric-tile, .site-card, .report-metric, .protocol-control, .protocol-result-card { border-radius: 9px !important; }
+.content-panel { box-shadow: 0 5px 16px rgba(0,0,0,.14) !important; }
+.metric-strip { gap: 8px !important; margin: 10px 0 !important; }
+.metric-tile { min-height: 62px !important; padding: 9px !important; }
+.metric-tile strong { font-size: 16px !important; }
+.metric-tile span, .metric-tile small { font-size: 7px !important; }
+.button { min-height: 31px !important; padding: 6px 10px !important; border-radius: 7px !important; font-size: 9px !important; }
+.button.small { min-height: 27px !important; padding: 5px 8px !important; font-size: 8px !important; }
+.notice, .feedback, .empty-state { margin-top: 10px !important; padding: 10px 12px !important; border-radius: 8px !important; font-size: 9px !important; line-height: 1.5 !important; }
+.app-footer { flex: 0 0 24px !important; min-height: 24px !important; padding: 0 18px 5px !important; font-size: 7px !important; }
+
+/* Species library: compact grid, less empty art and clearer information density. */
+#view-root .paleo-library-status { margin: 9px 0 10px !important; padding: 9px 11px !important; border-radius: 9px !important; }
+#view-root .paleo-status-symbol { width: 32px !important; height: 32px !important; flex-basis: 32px !important; border-radius: 8px !important; font-size: 11px !important; }
+#view-root .paleo-library-status strong { font-size: 11px !important; }
+#view-root .paleo-library-status small { margin-top: 2px !important; font-size: 8px !important; }
+#view-root .paleo-dossier-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 10px !important; margin-bottom: 12px !important; }
+#view-root .paleo-dossier-card { grid-template-columns: minmax(112px,.44fr) minmax(0,1fr) !important; min-height: 0 !important; border-radius: 9px !important; }
+#view-root .paleo-dossier-art { min-height: 225px !important; }
+#view-root .paleo-dossier-body { padding: 10px !important; }
+#view-root .paleo-dossier-body h2 { margin: 5px 0 2px !important; font-size: 15px !important; }
+#view-root .paleo-dossier-body > .latin { font-size: 9px !important; }
+#view-root .paleo-dossier-meta { font-size: 7px !important; }
+#view-root .paleo-facts { gap: 4px !important; margin: 6px 0 !important; }
+#view-root .paleo-facts > div { grid-template-columns: 66px minmax(0,1fr) !important; gap: 6px !important; padding: 5px 6px !important; }
+#view-root .paleo-facts small { font-size: 6.5px !important; }
+#view-root .paleo-facts strong { font-size: 8px !important; }
+#view-root .paleo-findings { margin: 3px 0 7px !important; padding: 7px 8px !important; }
+#view-root .paleo-findings ul { font-size: 8px !important; line-height: 1.4 !important; }
+#view-root .paleo-card-actions { gap: 5px !important; }
+#view-root .paleo-progress-note { margin-top: 5px !important; font-size: 8px !important; }
+#view-root .paleo-unknown-grid { grid-template-columns: repeat(5,minmax(0,1fr)) !important; gap: 7px !important; margin-bottom: 10px !important; }
+#view-root .paleo-unknown-card { min-height: 68px !important; padding: 7px !important; grid-template-columns: 28px minmax(0,1fr) !important; column-gap: 7px !important; }
+#view-root .paleo-unknown-art { width: 28px !important; height: 28px !important; }
+#view-root .paleo-unknown-card h3 { font-size: 9px !important; }
+#view-root .paleo-unknown-card p { font-size: 7px !important; }
+#view-root .paleo-unknown-card > small { font-size: 6px !important; }
+#view-root .paleo-page > .notice { margin: 9px 0 5px !important; padding: 8px 10px !important; font-size: 8px !important; }
+#view-root .species-card-art-wrap .species-card-art { height: 122px !important; min-height: 122px !important; }
+#view-root .species-card-copy { padding: 9px !important; }
+#view-root .species-card-copy h3 { margin: 4px 0 2px !important; font-size: 12px !important; }
+#view-root .species-card-copy p:not(.latin) { margin: 5px 0 !important; font-size: 9px !important; line-height: 1.4 !important; }
+#view-root .species-card-copy .latin { font-size: 8px !important; }
+#view-root .species-card-bottom { padding-top: 6px !important; font-size: 8px !important; }
+#view-root .relative-grid, #view-root .zoopedia-grid { gap: 8px !important; }
+#view-root .relative-card { min-height: 0 !important; padding: 10px !important; }
+#view-root .relative-card h3 { margin: 6px 0 2px !important; font-size: 11px !important; }
+#view-root .relative-card p { margin: 6px 0 !important; font-size: 8.5px !important; line-height: 1.45 !important; }
+#view-root .relative-card-art, #view-root .relative-card-art .art-placeholder { height: 90px !important; min-height: 90px !important; }
+#view-root .zoopedia-card { min-width: 0 !important; border-radius: 9px !important; }
+#view-root .zoopedia-card-art { height: 115px !important; min-height: 115px !important; }
+#view-root .zoopedia-card-content { padding: 9px !important; }
+#view-root .zoopedia-card-content h3 { margin: 5px 0 2px !important; font-size: 11px !important; }
+#view-root .zoopedia-card-content p { font-size: 8px !important; line-height: 1.4 !important; }
+#view-root .zoopedia-toolbar, #view-root .zoopedia-candidate-summary { margin: 8px 0 !important; padding: 8px !important; }
+#view-root .zoopedia-focus-state { gap: 12px !important; padding: 12px !important; }
+#view-root .zoopedia-focus-visual { min-height: 145px !important; }
+#view-root .zoopedia-focus-copy h2 { font-size: 17px !important; }
+#view-root .zoopedia-focus-copy p { font-size: 9px !important; line-height: 1.5 !important; }
+#view-root .zoopedia-method-grid { gap: 8px !important; margin-top: 10px !important; }
+#view-root .zoopedia-method-grid article { padding: 10px !important; }
+#view-root .zoopedia-method-grid h3 { margin: 5px 0 !important; font-size: 12px !important; }
+#view-root .zoopedia-method-grid p { min-height: 0 !important; margin: 4px 0 !important; font-size: 9px !important; line-height: 1.4 !important; }
+#view-root .zoopedia-disclaimer { margin-top: 9px !important; padding: 9px 11px !important; font-size: 8px !important; }
+
+/* Shared research workspaces: balanced columns and smaller stage minimums. */
+#view-root .scan-workspace, #view-root .archive-workspace, #view-root .compare-layout, #view-root .dna-workspace { gap: 10px !important; }
+#view-root .scan-stage { min-height: 300px !important; padding: 12px !important; }
+#view-root .scan-specimen { top: 83px !important; width: 150px !important; height: 150px !important; }
+#view-root .scan-stage::before { top: 48px !important; width: 220px !important; height: 220px !important; }
+#view-root .scan-stage::after { top: 67px !important; width: 178px !important; height: 178px !important; }
+#view-root .compare-layout { grid-template-columns:minmax(0,1.65fr) minmax(250px,.75fr) !important; }
+#view-root .compare-relative-grid { gap: 8px !important; }
+#view-root .species-detail-grid { gap: 6px !important; margin-top: 8px !important; }
+#view-root .species-detail { padding: 7px !important; }
+#view-root .species-detail strong { font-size: 9px !important; }
+#view-root .dna-workspace { grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr) !important; }
+#view-root .dna-primary-column, #view-root .dna-secondary-column { gap: 9px !important; }
+#view-root .dna-sequence-head { padding: 9px 11px !important; }
+#view-root .dna-grid-wrap { padding: 9px !important; }
+#view-root .dna-grid { grid-template-columns:repeat(24,minmax(19px,1fr)) !important; gap: 3px !important; min-width: 540px !important; }
+#view-root .dna-base, #view-root .dna-editor { height: 25px !important; font-size: 9px !important; }
+#view-root .dna-lane, #view-root .dna-instrument-readout > div { min-height: 0 !important; }
+#view-root .dna-helix-module { padding: 12px !important; border-radius: 10px !important; }
+#view-root .dna-helix-svg { min-height: 190px !important; }
+#view-root .dna-evidence-qc { gap: 7px !important; margin: 9px 0 !important; }
+#view-root .dna-evidence-qc > div { padding: 8px !important; }
+#view-root .dna-evidence-qc strong { font-size: 13px !important; }
+#view-root .dna-evidence-qc span { font-size: 8px !important; }
+
+/* Bioreactor: keep the visual and decision telemetry in one balanced view. */
+#view-root .development-cycle-header { padding: 12px 15px !important; }
+#view-root .development-cycle-header h2 { font-size: 18px !important; }
+#view-root .development-cycle-grid { grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr) !important; gap: 9px !important; padding: 9px !important; }
+#view-root .development-scene { min-height: clamp(245px,34vh,330px) !important; }
+#view-root .development-monitor-card { padding: 10px !important; }
+#view-root .development-monitor-heading h3 { font-size: 15px !important; }
+#view-root .development-telemetry-grid { gap: 5px !important; margin-top: 8px !important; }
+#view-root .development-telemetry-grid > div { padding: 7px !important; }
+#view-root .development-telemetry-grid strong { margin-top: 3px !important; font-size: 12px !important; }
+#view-root .development-main-progress { margin: 8px 0 !important; }
+#view-root .development-cycle-footer { padding: 9px 12px !important; }
+#view-root .development-phase-list { gap: 5px !important; }
+#view-root .development-phase-step { padding: 7px !important; }
+
+/* Dialogs: the header stays visible; only the content region scrolls. */
+.dialog-backdrop { padding: 12px !important; align-items: center !important; }
+.dialog-card {
+  width: min(900px, calc(100vw - 24px)) !important;
+  max-height: calc(100dvh - 24px) !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  border-radius: 11px !important;
+}
+.dialog-header { flex: 0 0 auto !important; padding: 11px 14px 9px !important; gap: 9px !important; }
+.dialog-header h2 { margin: 3px 0 0 !important; font-size: 17px !important; line-height: 1.2 !important; }
+.dialog-header p { margin: 3px 0 0 !important; font-size: 9px !important; line-height: 1.4 !important; }
+.dialog-content { flex: 1 1 auto !important; min-height: 0 !important; overflow-x: hidden !important; overflow-y: auto !important; padding: 12px 14px 14px !important; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.dialog-actions { gap: 7px !important; margin-top: 10px !important; }
+.dialog-close { width: 27px !important; height: 27px !important; flex: 0 0 27px !important; }
+#overlay-root .dialog-card.dialog-card-wide-research,
+#overlay-root .dialog-card:has(.sequential-evidence-dialog) { width: min(1040px,calc(100vw - 24px)) !important; max-height: calc(100dvh - 24px) !important; }
+#overlay-root .dialog-card-wide-research > .dialog-header { padding: 10px 14px !important; }
+#overlay-root .dialog-card-wide-research > .dialog-content.sequential-evidence-dialog,
+#overlay-root .dialog-card:has(.sequential-evidence-dialog) > .dialog-content.sequential-evidence-dialog { padding: 10px 14px 12px !important; }
+#overlay-root .sequential-evidence-dialog .relative-research-context { padding: 8px !important; margin-bottom: 8px !important; }
+#overlay-root .sequential-evidence-dialog .evidence-step-progress { gap: 5px !important; margin: 8px 0 12px !important; }
+#overlay-root .sequential-evidence-dialog .evidence-step-progress span { padding: 6px !important; font-size: 8px !important; }
+#overlay-root .sequential-evidence-dialog .relative-evidence-card { padding: 12px !important; border-radius: 9px !important; }
+#overlay-root .sequential-evidence-dialog .relative-evidence-card h3 { font-size: 17px !important; }
+#overlay-root .sequential-evidence-dialog .relative-evidence-card > p,
+#overlay-root .sequential-evidence-dialog .relative-evidence-detail > p { font-size: 10px !important; line-height: 1.5 !important; }
+#overlay-root .sequential-evidence-dialog .relative-research-footer { margin-top: 10px !important; padding: 8px 0 0 !important; }
+#overlay-root .dialog-card:has(.atlas-dossier-dialog) { width: min(1320px,calc(100vw - 24px)) !important; max-height: calc(100dvh - 24px) !important; }
+#overlay-root .atlas-dossier-header { padding: 10px 14px !important; }
+#overlay-root .atlas-dossier-header h2 { font-size: 18px !important; }
+#overlay-root .dialog-content.atlas-dossier-dialog { gap: 9px !important; padding: 10px !important; }
+#overlay-root .atlas-dossier-main-grid { grid-template-columns:minmax(170px,.65fr) minmax(0,1.6fr) minmax(170px,.65fr) !important; gap: 9px !important; }
+#overlay-root .atlas-dossier-facts, #overlay-root .atlas-dossier-context { padding: 10px !important; }
+#overlay-root .atlas-dossier-model-stage { min-height: clamp(210px,30vh,285px) !important; padding: 10px !important; }
+#overlay-root .atlas-description-block { padding: 9px 10px !important; }
+#overlay-root .atlas-description-block > p, #overlay-root .atlas-ecology-block p { font-size: 9px !important; line-height: 1.5 !important; }
+#overlay-root .species-relatives-board { margin-top: 9px !important; padding: 10px !important; }
+#overlay-root .species-relative-list { gap: 7px !important; }
+#overlay-root .species-relative-card { padding: 8px !important; }
+#overlay-root .atlas-dossier-footer { gap: 8px !important; padding-top: 7px !important; }
+#overlay-root .atlas-dossier-footer span { font-size: 8px !important; }
+
+/* Reduce excess motion for a calmer, denser workbench. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+@media (max-width: 1220px) {
+  html, body { min-width: 900px !important; }
+  .sidebar { flex-basis: 196px !important; width: 196px !important; min-width: 196px !important; }
+  .resource-strip { gap: 8px !important; padding-inline: 12px !important; }
+  .resource-summary { min-width: 88px !important; }
+  .resource-strip-end { display: none !important; }
+  #view-root { padding-inline: 12px !important; }
+  #view-root .paleo-dossier-grid { grid-template-columns: 1fr !important; }
+  #view-root .compare-layout { grid-template-columns: 1fr !important; }
+  #view-root .dna-workspace { grid-template-columns: 1fr !important; }
+  #overlay-root .atlas-dossier-main-grid { grid-template-columns:minmax(160px,.6fr) minmax(0,1.4fr) !important; }
+  #overlay-root .atlas-dossier-context { grid-column: 1 / -1 !important; }
+}
+@media (max-width: 1020px) {
+  .sidebar { flex-basis: 64px !important; width: 64px !important; min-width: 64px !important; padding-inline: 7px !important; }
+  .brand-lockup { justify-content: center !important; padding-inline: 0 !important; }
+  .brand-wordmark, .researcher-profile-identity, .researcher-profile-head .profile-edit-button,
+  .researcher-profile-stats, .researcher-xp-block, .nav-caption, .nav-item > span:nth-child(2),
+  .nav-item > i, .campaign-card { display: none !important; }
+  .researcher-profile-panel { padding: 6px !important; }
+  .researcher-profile-head { display: flex !important; justify-content: center !important; }
+  .nav-item, .nav-item.compact { justify-content: center !important; padding: 5px !important; }
+  .nav-symbol, .nav-item.compact .nav-symbol { flex-basis: 29px !important; width: 29px !important; height: 29px !important; }
+}
+@media (max-height: 820px) {
+  .sidebar { padding-top: 9px !important; padding-bottom: 6px !important; }
+  .brand-lockup { padding-bottom: 8px !important; }
+  .researcher-profile-panel { margin-bottom: 8px !important; padding: 7px !important; }
+  .sidebar-rule { margin-bottom: 8px !important; }
+  .nav-item { min-height: 38px !important; padding-block: 4px !important; }
+  .nav-item.compact { min-height: 33px !important; }
+  .sidebar-lower { margin-top: 8px !important; }
+  .topbar { flex-basis: 40px !important; min-height: 40px !important; }
+  .resource-strip { flex-basis: 48px !important; min-height: 48px !important; }
+  #view-root { padding-top: 10px !important; padding-bottom: 10px !important; }
+  .page-heading { margin-bottom: 9px !important; }
+  #view-root .development-scene { min-height: 220px !important; }
+}
+@media (max-width: 760px) {
+  html, body { min-width: 0 !important; }
+  .topbar { padding-inline: 9px !important; }
+  .topbar-actions .simulation-state { display: none !important; }
+  .resource-strip { overflow-x: auto !important; justify-content: flex-start !important; }
+  .resource-summary { min-width: 82px !important; }
+  .resource-strip-end { display: none !important; }
+  #view-root .paleo-dossier-grid { grid-template-columns: 1fr !important; }
+  #view-root .paleo-unknown-grid { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  #view-root .development-cycle-grid { grid-template-columns: 1fr !important; }
+  #overlay-root .atlas-dossier-main-grid { grid-template-columns: 1fr !important; }
+  #overlay-root .atlas-dossier-context { grid-column: auto !important; }
+}

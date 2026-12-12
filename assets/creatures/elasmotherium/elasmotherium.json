@@ -1,0 +1,64 @@
+{
+  "name": "Sibirya Tekboynuzlu Gergedanı",
+  "scientificName": "Elasmotherium sibiricum",
+  "era": "Cenozoic",
+  "period": "Pleistosen",
+  "gci": 7.2,
+  "diet": "Otçul",
+  "region": "Doğu Avrupa, Sibirya ve Orta Asya",
+  "dimensions": "Büyük gergedan; güvenilir uzunluk ve omuz yüksekliği aralığı kaynak kaydına göre girilecek",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Elasmotherium sibiricum, geniş kafatası ve alın bölgesindeki büyük kemiksi çıkıntıyla tanınan soyu tükenmiş bir elasmotheriine gergedandır. Çıkıntı, büyük bir keratin boynuzunu desteklemiş olabilir; boynuzun kendisi fosilde korunmuş değildir.",
+  "ecology": "Açık otlak ve step ortamlarıyla ilişkilendirilir. Beslenme ve yayılım yorumları bölgesel fosil ve izotop kayıtlarına göre değerlendirilmelidir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek genom karmaşıklığı veya diriltilebilirlik ölçüsü değildir.",
+  "scanClues": [
+    "Alın bölgesinde belirgin kemiksi çıkıntı",
+    "Yüksek taçlı azı dişleri",
+    "Avrasya Pleistosen step tortulları"
+  ],
+  "relatives": [
+    {
+      "id": "indian-rhino",
+      "name": "Hint gergedanı",
+      "scientificName": "Rhinoceros unicornis",
+      "relationship": "Yaşayan gergedan ailesi karşılaştırması",
+      "cost": 26000,
+      "note": "Elasmotherium ile aynı yaşayan tür veya doğrudan ata değildir. Gergedan anatomisi ve otçul fizyolojisi için geniş aile karşılaştırması sağlar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 52,
+    "nutrient": 78,
+    "pace": 42
+  },
+  "referenceSequence": "GACCTAGTTCGATACCGTATCGGA",
+  "baseStats": {
+    "sizeM": 4.5,
+    "weightKg": 3500,
+    "hp": 86,
+    "speed": 35,
+    "armor": 78,
+    "mobility": 32
+  },
+  "assetId": "MAMM-007",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "elasmotherium",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

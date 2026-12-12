@@ -1,0 +1,77 @@
+{
+  "name": "Ugrunaaluk kuukpikensis",
+  "scientificName": "Ugrunaaluk kuukpikensis",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Erken Maastrihtiyen",
+  "gci": 6.0,
+  "diet": "Otçul",
+  "region": "Prince Creek Formasyonu · Kuzey Alaska, ABD",
+  "dimensions": "Hadrosaurid; fosil materyalinin önemli bölümü genç bireylerden gelir",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Ugrunaaluk kuukpikensis, Alaska’nın Prince Creek Formasyonu’ndaki Liscomb kemik yatağından tanımlanmış bir hadrosaurid adıdır. Taksonun geçerliliği ve Edmontosaurus ile ayrımı literatürde tartışmalıdır; bu dosyada belirsizlik gizlenmez.",
+  "ecology": "Geç Kretase Arktik taşkın ovasında yaşamıştır. Mevsimsel ışık ve soğuk koşullar, bu kuzey enlemi dinozor ekolojisinin önemli araştırma başlıklarıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır. Türün taksonomik durumu tartışmalı olduğundan bu kayıt araştırma notuyla sunulur.",
+  "scanClues": [
+    "Hadrosaurid diş bataryası",
+    "Liscomb bonebed genç birey materyali",
+    "Prince Creek Formasyonu Arktik tortulları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 48,
+    "nutrient": 82,
+    "pace": 45
+  },
+  "referenceSequence": "AAGCTTACCGATGGTACCTAACGT",
+  "baseStats": {
+    "sizeM": 6.0,
+    "weightKg": 1500,
+    "hp": 72,
+    "speed": 49,
+    "armor": 44,
+    "mobility": 48
+  },
+  "assetId": "MESO-013",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Ugrunaaluk kuukpikensis taxonomic status discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5383305/",
+      "field": "taksonomik belirsizlik, Prince Creek Formasyonu"
+    },
+    {
+      "title": "Ugrunaaluk original field context · Alaska Geographic",
+      "url": "https://akgeo.org/new-dinosaur-discovery-ugrunaaluk-kuukpikensis-or-ancient-grazer/",
+      "field": "Alaska saha bağlamı"
+    }
+  ],
+  "taxonomicCaution": "Taksonomik statü literatürde tartışmalıdır; sunumdan önce güncel taksonomik değerlendirmeyi kontrol et.",
+  "id": "ugrunaaluk-kuukpikensis",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

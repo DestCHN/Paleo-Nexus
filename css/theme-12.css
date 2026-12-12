@@ -1,0 +1,448 @@
+/* Paleo Nexus 12.0 — clarity-first interface layer */
+:root {
+  --pn-bg: #f3f5f8;
+  --pn-surface: #ffffff;
+  --pn-surface-soft: #f7f9fc;
+  --pn-ink: #172635;
+  --pn-muted: #657586;
+  --pn-line: #dfe6ee;
+  --pn-navy: #142536;
+  --pn-navy-2: #1d3448;
+  --pn-blue: #2878bd;
+  --pn-teal: #168d83;
+  --pn-amber: #c98728;
+  --pn-radius: 16px;
+  --pn-shadow: 0 8px 28px rgba(22, 42, 61, .055);
+}
+html { background: var(--pn-bg); }
+body { background: var(--pn-bg) !important; color: var(--pn-ink) !important; font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 14px; }
+button, input, select, textarea { font: inherit; }
+.app-shell { background: var(--pn-bg) !important; gap: 0 !important; }
+.sidebar { background: var(--pn-navy) !important; color: #e8f0f7 !important; border-right: 1px solid #243b50 !important; box-shadow: 8px 0 30px rgba(15, 32, 48, .07); }
+.brand-lockup { padding: 23px 20px 19px !important; gap: 12px !important; }
+.brand-wordmark strong { color: #f5f9fd !important; letter-spacing: .13em !important; font-size: 13px !important; }
+.brand-wordmark span { color: #9db1c3 !important; letter-spacing: .12em !important; font-size: 9px !important; }
+.brand-mark { border-radius: 12px !important; background: linear-gradient(145deg,#244966,#1b786f) !important; box-shadow: inset 0 0 0 1px #53748b !important; }
+.sidebar-rule { background: #2c4357 !important; margin: 0 18px 20px !important; }
+.nav-caption { color: #7f9ab0 !important; font-size: 9px !important; letter-spacing: .16em !important; padding-left: 20px !important; }
+.primary-nav, .sidebar-lower { gap: 5px !important; padding-left: 10px !important; padding-right: 10px !important; }
+.nav-item { border: 1px solid transparent !important; border-radius: 11px !important; min-height: 55px !important; padding: 9px 10px !important; color: #bdcbd7 !important; transition: background .16s ease, border-color .16s ease, color .16s ease; }
+.nav-item:hover { background: #20384d !important; color: #fff !important; }
+.nav-item.active { background: #29445b !important; color: #fff !important; border-color: #3b5c73 !important; box-shadow: inset 3px 0 #67d2bd !important; }
+.nav-item strong { font-size: 12px !important; font-weight: 650 !important; }
+.nav-item small { color: #8fa6b9 !important; font-size: 10px !important; margin-top: 3px !important; }
+.nav-item.active small { color: #c3d5e2 !important; }
+.nav-symbol { border-radius: 8px !important; background: rgba(255,255,255,.055) !important; color: #8db3c9 !important; min-width: 32px !important; }
+.nav-item.active .nav-symbol { color: #a5f0df !important; background: rgba(103,210,189,.12) !important; }
+.campaign-card { background: #1b3449 !important; border: 1px solid #304b60 !important; border-radius: 13px !important; padding: 15px !important; }
+.campaign-card-top span:first-child { color: #9db2c2 !important; font-size: 9px !important; letter-spacing: .11em !important; }
+.campaign-number { color: #f6fafc !important; font-size: 27px !important; }
+.campaign-track { background: #314b5e !important; border-radius: 99px !important; overflow: hidden; }
+.campaign-track span { background: linear-gradient(90deg,#58b6aa,#9ae1c8) !important; }
+.campaign-card p { color: #a8bdcc !important; font-size: 11px !important; line-height: 1.5 !important; }
+.researcher-card { background: #102130 !important; border-top: 1px solid #2b4255 !important; padding: 15px 16px !important; }
+.researcher-avatar { background: #315d76 !important; border: 1px solid #4d7891 !important; color: #fff !important; border-radius: 12px !important; }
+.researcher-copy span { color: #8ba4b8 !important; font-size: 8px !important; letter-spacing: .12em !important; }
+.researcher-copy strong { color: #f5f9fc !important; }
+.researcher-copy small { color: #9bb0c0 !important; }
+.main-column { min-width: 0; background: var(--pn-bg) !important; }
+.topbar { background: rgba(255,255,255,.94) !important; border-bottom: 1px solid var(--pn-line) !important; min-height: 56px !important; padding: 0 30px !important; backdrop-filter: blur(12px); }
+.page-location { color: #8794a1 !important; font-size: 10px !important; letter-spacing: .08em !important; }
+.page-location strong { color: #2a4054 !important; }
+.simulation-state { background: #edf7f5 !important; color: #287b72 !important; border: 1px solid #d4ebe5 !important; border-radius: 999px !important; padding: 7px 10px !important; font-size: 9px !important; }
+.version-tag { background: #eaf1f8 !important; color: #375a78 !important; border: 1px solid #d7e3ef !important; border-radius: 7px !important; font-weight: 750 !important; padding: 6px 8px !important; }
+.resource-strip { background: #fff !important; border-bottom: 1px solid var(--pn-line) !important; min-height: 86px !important; padding: 14px 30px !important; gap: 22px !important; }
+.resource-summary { gap: 11px !important; }
+.resource-summary small { color: #718091 !important; font-size: 9px !important; letter-spacing: .08em !important; }
+.resource-summary strong { color: #1e3346 !important; font-size: 17px !important; font-weight: 750 !important; }
+.resource-icon { border-radius: 11px !important; background: #eef4f9 !important; color: #3675a4 !important; width: 39px !important; height: 39px !important; }
+.budget-icon { background: #fbf3e7 !important; color: #ad7628 !important; }
+.dna-icon { background: #e8f6f3 !important; color: #168d83 !important; }
+.organism-icon { background: #f1ecfb !important; color: #7961b4 !important; }
+.resource-separator { background: #e5eaf0 !important; height: 36px !important; }
+.save-status { color: #718294 !important; font-size: 9px !important; letter-spacing: .06em !important; }
+.save-status i { background: #20a18e !important; box-shadow: 0 0 0 4px #e1f5f0 !important; }
+#view-root { padding: 0 !important; outline: none; }
+.page-shell { max-width: 1540px !important; margin: 0 auto !important; padding: 27px 30px 40px !important; gap: 22px !important; }
+.page-heading { margin-bottom: 2px !important; align-items: flex-end !important; gap: 18px !important; }
+.page-heading h1, .page-heading h2 { color: #172c3e !important; letter-spacing: -.035em !important; line-height: 1.12 !important; }
+.page-heading p { color: #667789 !important; line-height: 1.65 !important; max-width: 760px !important; font-size: 13px !important; }
+.page-heading .panel-label, .panel-label { color: #71879a !important; font-size: 9px !important; letter-spacing: .15em !important; font-weight: 750 !important; }
+.content-panel, .site-card, .species-card, .hero-panel, .dna-helix-module, .base-editor-panel, .atlas-profile-hero, .relative-card, .evidence-card, .log-entry, .metric-card { background: var(--pn-surface) !important; border: 1px solid var(--pn-line) !important; border-radius: var(--pn-radius) !important; box-shadow: var(--pn-shadow) !important; }
+.content-panel { padding: 22px !important; }
+.panel-header { border-bottom: 1px solid #e8edf2 !important; padding-bottom: 15px !important; margin-bottom: 18px !important; gap: 12px !important; }
+.panel-header h2, .panel-header h3 { color: #20374a !important; letter-spacing: -.02em !important; }
+.panel-header p { color: #718091 !important; line-height: 1.6 !important; }
+.hero-panel { overflow: hidden; background: linear-gradient(115deg,#fff 0%,#f5fafb 62%,#e9f5f4 100%) !important; min-height: 300px !important; padding: 30px !important; }
+.hero-copy { max-width: 660px !important; }
+.hero-kicker { color: #397c78 !important; font-size: 10px !important; letter-spacing: .13em !important; font-weight: 750 !important; }
+.hero-copy h2 { color: #173044 !important; font-size: clamp(30px,3vw,44px) !important; letter-spacing: -.045em !important; line-height: 1.08 !important; }
+.hero-copy h2 em { color: #188b80 !important; }
+.hero-copy p { color: #647789 !important; line-height: 1.75 !important; max-width: 570px !important; }
+.hero-art { opacity: .88; }
+.scan-art { border: 1px solid #9ac9c4 !important; background: radial-gradient(circle at 50% 45%,#e6f8f3,#cfe9e8 58%,#eaf5f7) !important; box-shadow: 0 0 0 14px rgba(34,139,128,.055),0 0 0 32px rgba(34,139,128,.035) !important; }
+.scan-art-inner { border-color: #78b8b1 !important; }
+.scan-art-symbol { color: #278b83 !important; }
+.orbit-ring { border-color: #a4d0cc !important; }
+.orbit-tag { background: rgba(255,255,255,.94) !important; color: #47716f !important; border: 1px solid #d1e7e4 !important; border-radius: 7px !important; }
+.field-route { border-top-color: #d8e7e7 !important; color: #6a828c !important; }
+.field-route strong { color: #38576a !important; }
+.section-row { margin: 8px 0 0 !important; align-items: end !important; }
+.section-row h2 { color: #21384b !important; letter-spacing: -.025em !important; }
+.section-row p { color: #728293 !important; line-height: 1.55 !important; }
+.section-count { color: #507185 !important; background: #eaf2f7 !important; border: 1px solid #dce8ef !important; border-radius: 999px !important; padding: 7px 10px !important; font-size: 9px !important; }
+.site-grid { gap: 14px !important; }
+.site-card { padding: 18px !important; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.site-card:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(22,42,61,.09) !important; border-color: #bfd1df !important; }
+.site-card h3, .site-card h2 { color: #21394c !important; }
+.site-card p { color: #6c7e8d !important; line-height: 1.6 !important; }
+.site-coordinate { color: #8393a1 !important; font-size: 9px !important; letter-spacing: .1em !important; }
+.button { border-radius: 9px !important; min-height: 39px !important; padding: 10px 15px !important; font-weight: 700 !important; font-size: 12px !important; transition: transform .15s ease, filter .15s ease, box-shadow .15s ease; }
+.button:hover { filter: brightness(1.03); transform: translateY(-1px); }
+.button.primary { background: #207baf !important; color: #fff !important; border: 1px solid #207baf !important; box-shadow: 0 4px 10px rgba(32,123,175,.14) !important; }
+.button.secondary { background: #fff !important; color: #35556d !important; border: 1px solid #d5e0e9 !important; }
+.button.danger { background: #b63d43 !important; color: #fff !important; border: 1px solid #b63d43 !important; }
+.pill, .status-pill, .tag { border-radius: 999px !important; }
+.field-input, .field-select, .field-textarea, select, textarea, input { border-color: #d4dfe8 !important; border-radius: 9px !important; background: #fff !important; color: #203548 !important; }
+.field-input:focus, .field-select:focus, .field-textarea:focus, select:focus, textarea:focus, input:focus { outline: 3px solid rgba(45,132,184,.14) !important; border-color: #579ac0 !important; }
+.dna-lab-panel { border-top: 3px solid #2385ad !important; }
+.dna-helix-module { padding: 22px !important; overflow: hidden; }
+.dna-helix-module-head h3 { color: #1c3a50 !important; font-size: 18px !important; }
+.dna-helix-module-head p { color: #718292 !important; line-height: 1.6 !important; }
+.dna-helix-svg { background: linear-gradient(180deg,#f8fbfd,#f1f7fa) !important; border: 1px solid #e2ebf1 !important; border-radius: 12px !important; min-height: 150px; }
+.helix-backbone { stroke-width: 3.5 !important; }
+.helix-rung-group text { font-size: 12px !important; font-weight: 800 !important; }
+.helix-rung-group.match line { stroke: #58b5a9 !important; }
+.helix-rung-group.match circle { fill: #fff !important; stroke: #279b8c !important; stroke-width: 2 !important; }
+.helix-rung-group.match text { fill: #24796f !important; }
+.helix-rung-group.mismatch line { stroke: #d58d30 !important; stroke-width: 4 !important; }
+.helix-rung-group.mismatch circle { fill: #fff3dc !important; stroke: #cf8624 !important; stroke-width: 2 !important; }
+.helix-rung-group.mismatch text { fill: #a56b1e !important; }
+.dna-lane-base, .dna-grid button { border-radius: 8px !important; border: 1px solid #dbe5ed !important; background: #f8fbfd !important; color: #2b485f !important; }
+.dna-lane-base.active, .dna-grid button.active { border-color: #238bb4 !important; box-shadow: 0 0 0 3px rgba(35,139,180,.13) !important; }
+.dna-lane-base.mismatch { background: #fff5e4 !important; border-color: #e5b66d !important; color: #945e15 !important; }
+.base-editor-panel { padding: 20px !important; }
+.dna-summary-item { background: #f7fafc !important; border: 1px solid #e4ebf1 !important; border-radius: 11px !important; padding: 14px !important; }
+.dna-summary-item span { color: #748594 !important; font-size: 9px !important; }
+.dna-summary-item strong { color: #1d3b50 !important; }
+.dna-validation-footer { background: #f4f8fa !important; border: 1px solid #e0e9ef !important; border-radius: 12px !important; padding: 16px !important; }
+.atlas-profile-hero { overflow: hidden; }
+.atlas-profile-rail, .atlas-context-rail { background: #fbfcfd !important; }
+.atlas-panel-kicker { color: #7a8d9c !important; letter-spacing: .13em !important; }
+.atlas-profile-rail h3, .atlas-context-rail h3 { color: #20394d !important; }
+.atlas-specimen-stage { background: radial-gradient(circle at 50% 35%,#f2f8f7,#e5eff0) !important; }
+.atlas-stage-caption h2 { color: #183449 !important; }
+.atlas-map-visual { background: #edf5f5 !important; border: 1px solid #dce9e8 !important; border-radius: 12px !important; }
+.app-footer { color: #8a98a5 !important; border-top: 1px solid #e0e7ed !important; padding: 15px 30px !important; background: #f7f9fb !important; font-size: 9px !important; }
+.dialog-backdrop { background: rgba(12,27,40,.56) !important; backdrop-filter: blur(5px); }
+.dialog-card { border: 1px solid #dce5ec !important; border-radius: 18px !important; box-shadow: 0 24px 80px rgba(8,24,38,.25) !important; background: #fff !important; color: #1d3447 !important; }
+.dialog-header h2 { color: #193348 !important; letter-spacing: -.025em !important; }
+.dialog-header p, .dialog-content p { color: #6b7e8e !important; line-height: 1.65 !important; }
+.reset-warning { background: #fff7ed; border: 1px solid #f1d7b4; border-radius: 12px; padding: 16px 18px; color: #6c4c2a; }
+.reset-warning strong { color: #8e551e; }
+.reset-warning ul { padding-left: 20px; line-height: 1.9; margin: 9px 0; }
+.reset-warning p { margin-bottom: 0; font-size: 12px; }
+.reset-nav-item .nav-symbol { color: #e5b46e !important; }
+.toast { border-radius: 10px !important; box-shadow: 0 10px 32px rgba(13,32,47,.16) !important; }
+/* Keep dense scientific tools usable on laptop screens. */
+@media (max-width: 1200px) {
+  .topbar { padding: 0 20px !important; }
+  .resource-strip { padding: 12px 20px !important; gap: 14px !important; flex-wrap: wrap; }
+  .resource-summary strong { font-size: 15px !important; }
+  .page-shell { padding: 22px 20px 32px !important; }
+  .hero-panel { padding: 24px !important; }
+}
+@media (max-width: 900px) {
+  .app-shell { display: block !important; }
+  .sidebar { width: 100% !important; position: relative !important; height: auto !important; }
+  .brand-lockup { padding: 14px 16px !important; }
+  .primary-nav, .sidebar-lower { display: flex !important; flex-direction: row !important; overflow-x: auto !important; padding: 0 10px 10px !important; }
+  .nav-item { min-width: 190px !important; }
+  .sidebar-lower .campaign-card, .researcher-card, .sidebar-rule, .nav-caption { display: none !important; }
+  .resource-strip-end { display: none !important; }
+  .hero-panel { grid-template-columns: 1fr !important; }
+  .hero-art { display: none !important; }
+}
+@media (max-width: 620px) {
+  .topbar { padding: 0 14px !important; }
+  .resource-strip { padding: 12px 14px !important; }
+  .resource-separator { display: none !important; }
+  .resource-summary { min-width: calc(50% - 10px); }
+  .page-shell { padding: 17px 13px 26px !important; }
+  .hero-panel { padding: 20px !important; }
+  .hero-copy h2 { font-size: 31px !important; }
+  .content-panel, .dna-helix-module, .base-editor-panel { padding: 15px !important; }
+  .page-heading { align-items: flex-start !important; flex-direction: column !important; }
+  .app-footer { padding: 12px 14px !important; }
+}
+
+/* 12.0 Research Edition: evidence-gated libraries */
+.paleo-library-status { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:13px 16px; border:1px solid #dce6ed; background:#fff; border-radius:13px; }
+.paleo-library-status > div { display:flex; align-items:center; gap:11px; }
+.paleo-status-symbol { display:grid; place-items:center; width:38px; height:38px; border-radius:11px; background:#e9f6f3; color:#218c81; font-weight:900; font-size:13px; }
+.paleo-library-status strong, .paleo-library-status small { display:block; }
+.paleo-library-status strong { color:#29475c; font-size:12px; }
+.paleo-library-status small { color:#8393a0; margin-top:3px; font-size:10px; }
+.paleo-dossier-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
+.paleo-dossier-card { overflow:hidden; display:grid; grid-template-columns:minmax(125px,.72fr) minmax(0,1.4fr); background:#fff; border:1px solid #dfe8ed; border-radius:15px; box-shadow:var(--pn-shadow); min-width:0; }
+.paleo-dossier-art { background:linear-gradient(145deg,#eaf4f5,#f8fbfc); display:flex; align-items:center; justify-content:center; min-height:230px; padding:12px; overflow:hidden; }
+.paleo-dossier-art .species-art { width:100%; height:100%; min-height:180px; }
+.paleo-dossier-art .species-art img { object-fit:contain; width:100%; height:100%; }
+.paleo-dossier-body { min-width:0; padding:16px 15px 13px; }
+.paleo-dossier-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px; text-transform:uppercase; font-size:9px; font-weight:800; letter-spacing:.06em; color:#738999; }
+.paleo-dossier-body h2 { color:#1f3a4e; font-size:20px; line-height:1.15; letter-spacing:-.03em; margin:11px 0 3px; }
+.paleo-dossier-body .latin { color:#798c99; margin:0 0 12px; font-style:italic; font-size:11px; }
+.paleo-facts { display:grid; gap:9px; }
+.paleo-facts > div { border-top:1px solid #edf1f4; padding-top:8px; display:flex; flex-direction:column; gap:4px; }
+.paleo-facts small { font-size:8px; letter-spacing:.11em; font-weight:800; color:#8594a0; }
+.paleo-facts strong { font-size:10px; line-height:1.5; color:#405b6c; font-weight:650; }
+.paleo-findings { margin-top:10px; color:#5a7180; font-size:10px; }
+.paleo-findings > strong { color:#31556a; display:block; margin-bottom:4px; }
+.paleo-findings ul { margin:0; padding-left:17px; line-height:1.55; }
+.paleo-card-actions { display:flex; flex-wrap:wrap; gap:7px; margin-top:13px; }
+.paleo-card-actions .button { white-space:normal; }
+.paleo-progress-note { color:#91a0aa; font-size:9px; margin:9px 0 0; }
+.paleo-unknown-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:14px; }
+.paleo-unknown-card { min-height:106px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:7px; border:1px dashed #d4e0e7; background:#f8fafc; border-radius:13px; color:#97a6b1; }
+.paleo-unknown-mark { font-size:24px; letter-spacing:.16em; font-weight:850; color:#8fa3b0; }
+.paleo-unknown-card h3 { font-size:11px; color:#879ba8; margin:0; }
+.paleo-unknown-card p { font-size:10px; margin:0; }
+.reference-collection-actions { display:flex; flex-wrap:wrap; gap:7px; }
+.reference-number { font-size:9px; font-weight:800; color:#748997; letter-spacing:.08em; }
+.relative-card.evidence-ready { border-color:#d4e9e4 !important; }
+.zoopedia-unknown { background:#f8fafc !important; border-style:dashed !important; color:#91a0aa; }
+.zoopedia-unknown h3, .zoopedia-unknown .latin, .zoopedia-unknown .zoopedia-description, .zoopedia-unknown .zoopedia-meta, .zoopedia-unknown .zoopedia-targets { color:#99a7b1 !important; }
+.zoopedia-unknown .zoopedia-animal-mark { background:#eef2f5 !important; color:#879aa7 !important; }
+@media (max-width: 1250px) {
+  .paleo-dossier-grid { grid-template-columns:1fr; }
+}
+@media (max-width: 900px) {
+  .paleo-dossier-card { grid-template-columns:120px minmax(0,1fr); }
+}
+@media (max-width: 620px) {
+  .paleo-dossier-card { grid-template-columns:1fr; }
+  .paleo-dossier-art { min-height:150px; max-height:180px; }
+  .paleo-unknown-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .paleo-library-status { align-items:flex-start; flex-direction:column; }
+}
+
+.protocol-setting-visual { display:grid; grid-template-columns:minmax(130px,180px) minmax(0,1fr); gap:18px; align-items:start; }
+.protocol-guide-photo { position:relative; min-width:0; height:156px; margin:0; border:1px solid #526b70; border-radius:12px; overflow:hidden; background:linear-gradient(145deg,#243d4a,#142734); }
+.protocol-guide-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+.protocol-photo-fallback { display:none; position:absolute; inset:0; place-items:center; color:#7bd7c3; font-size:26px; font-weight:900; letter-spacing:.12em; background:radial-gradient(circle at 50% 35%,#305b66,#172b38 70%); }
+.protocol-guide-photo.image-unavailable .protocol-photo-fallback, .setting-help-image.image-unavailable .protocol-photo-fallback, .incubation-target-thumb.image-unavailable .protocol-photo-fallback { display:grid; }
+.protocol-guide-photo figcaption { position:absolute; left:0; right:0; bottom:0; display:flex; flex-direction:column; gap:2px; padding:7px 8px; background:rgba(9,23,32,.86); color:#d6e1e7; font-size:9px; line-height:1.3; }
+.protocol-guide-photo figcaption a, .setting-help-image figcaption a { color:#94dcd0; text-decoration:underline; text-underline-offset:2px; font-weight:800; }
+.protocol-guide-photo figcaption span { color:#c5d2d9; font-size:8px; }
+.protocol-guide-copy { min-width:0; }
+.protocol-guide-step { display:inline-flex; align-items:center; padding:5px 8px; margin-bottom:7px; border-radius:6px; color:#a8ead7; background:#224a46; border:1px solid #43796f; font-size:9px; font-weight:850; letter-spacing:.1em; }
+.protocol-guide-copy h3 { color:#fff !important; margin:0 0 6px !important; font-size:19px !important; line-height:1.2; }
+.protocol-guide-copy > p { margin:0; color:#d5e0e3 !important; font-size:12px !important; line-height:1.65 !important; }
+.protocol-impact-note { margin-top:11px; padding:10px 12px; border:1px solid #536b70; border-radius:9px; background:#263638; }
+.protocol-impact-note strong { display:block; color:#9cded1; font-size:9px; letter-spacing:.1em; }
+.protocol-impact-note p { margin:4px 0 0; color:#e1e9e8; font-size:11px; line-height:1.55; }
+.protocol-guide-copy .protocol-reference-tag { margin-top:10px; display:inline-flex; min-width:130px; }
+.protocol-step-progress { display:flex; align-items:center; gap:8px; margin:14px 20px 0; padding:10px 12px; border:1px solid #465b5d; border-radius:9px; background:#263334; }
+.protocol-step-progress span { color:#9aaeb3; font-size:9px; font-weight:800; white-space:nowrap; }
+.protocol-step-progress span.active { color:#9be2d0; }
+.protocol-step-progress i { display:block; flex:1; height:3px; min-width:10px; border-radius:10px; background:#465859; }
+.protocol-step-progress i.active { background:#65c9b0; }
+.protocol-result-card [data-preview-success], .protocol-result-card [data-preview-risk] { transition:color .15s ease; }
+.protocol-actions .button:disabled { opacity:.4; cursor:not-allowed; transform:none; }
+.setting-help-dialog { display:grid; grid-template-columns:minmax(190px,260px) minmax(0,1fr); gap:20px; align-items:start; }
+.setting-help-image { position:relative; height:220px; margin:0; border:1px solid #dce5ec; border-radius:12px; background:#edf3f6; overflow:hidden; }
+.setting-help-image img { display:block; width:100%; height:100%; object-fit:cover; }
+.setting-help-image figcaption { position:absolute; bottom:0; left:0; right:0; padding:9px 10px; display:flex; flex-direction:column; gap:4px; background:rgba(19,38,52,.9); color:#edf4f7; font-size:10px; }
+.setting-help-image figcaption span { color:#d0dce2; font-size:9px; }
+.setting-help-image .protocol-photo-fallback { color:#5f9e9b; background:linear-gradient(145deg,#edf7f6,#dcebed); }
+.setting-help-copy { min-width:0; }
+.setting-help-copy h3 { margin:0 0 6px; color:#17394f; font-size:15px; }
+.setting-help-copy p { margin:0 0 15px; color:#435f71 !important; font-size:12px; line-height:1.7 !important; }
+.setting-help-example { padding:12px 14px; border:1px solid #d9e9e4; border-left:4px solid #2c9a86; border-radius:9px; background:#f2faf7; }
+.setting-help-example strong { display:block; margin-bottom:4px; color:#1b6259; font-size:11px; }
+.setting-help-example p { margin:0; color:#4c6d70 !important; font-size:11px; }
+.setting-help-dialog .dialog-actions { grid-column:1 / -1; display:flex; justify-content:flex-end; gap:8px; padding-top:5px; }
+.protocol-control { padding:16px !important; }
+.protocol-control-foot { margin-top:12px !important; }
+.protocol-control-foot .text-action { color:#a6e3d5 !important; min-height:32px; padding:7px 0 !important; }
+.dialog-header h2 { color:#193348 !important; }
+.dialog-content h3 { color:#203e52; }
+.dialog-content .relative-evidence-card h3 { color:#f3f8f8 !important; }
+@media (max-width:780px) {
+  .protocol-setting-visual { grid-template-columns:1fr; }
+  .protocol-guide-photo { height:170px; }
+  .protocol-step-progress { gap:5px; margin-left:14px; margin-right:14px; }
+  .protocol-step-progress span { font-size:8px; }
+  .setting-help-dialog { grid-template-columns:1fr; }
+  .setting-help-image { height:190px; }
+}
+.protocol-guide-photo figcaption button, .setting-help-image figcaption button { align-self:flex-start; padding:0; background:transparent; border:0; color:#94dcd0; cursor:pointer; text-decoration:underline; text-underline-offset:2px; font-size:9px; font-weight:850; }
+.protocol-guide-photo figcaption button:hover, .setting-help-image figcaption button:hover { color:#fff; }
+.incubation-visual-caption { align-items:center; }
+.incubation-target-thumb { position:relative; flex:0 0 72px; width:72px; height:78px; border:1px solid #627b7b; border-radius:9px; overflow:hidden; background:#243a41; }
+.incubation-target-thumb img { display:block; width:100%; height:100%; object-fit:cover; }
+.incubation-target-thumb .protocol-photo-fallback { font-size:16px; }
+.incubation-target-thumb small { position:absolute; bottom:0; left:0; right:0; padding:3px 4px; text-align:center; color:#e6f0f0; background:rgba(9,21,28,.82); font-size:7px; letter-spacing:.04em; }
+.incubation-target-copy { min-width:0; flex:1; }
+
+.scan-result-layout { display:grid; grid-template-columns:150px minmax(0,1fr); gap:17px; align-items:start; }
+.scan-result-profile { min-width:0; }
+.scan-result-profile h2 { margin:12px 0 5px !important; color:#17394f !important; font-size:22px !important; font-weight:850; line-height:1.22; }
+.scan-result-profile .scan-result-scientific { margin:0 0 12px !important; color:#466276 !important; font-size:12px !important; line-height:1.45 !important; }
+.scan-result-profile .scan-result-summary { margin:0 0 12px !important; color:#3e596d !important; font-size:12px !important; line-height:1.7 !important; }
+.reference-photo-art { position:relative; overflow:hidden; }
+.reference-photo-art > img[data-reference-image] { display:block; width:100%; height:100%; min-height:125px; object-fit:cover; }
+.reference-photo-art .reference-photo-source { position:absolute; left:0; right:0; bottom:0; z-index:2; padding:6px 7px; background:rgba(11,25,34,.88); color:#e7f0f4; font-size:8px; font-weight:800; letter-spacing:.035em; line-height:1.25; }
+.reference-photo-source button { border:0; padding:0; color:#91e0d0; background:transparent; font:inherit; text-decoration:underline; cursor:pointer; }
+.reference-photo-source button:hover { color:#fff; }
+.reference-photo-art.image-unavailable .reference-photo-source { display:none; }
+.art-placeholder[hidden] { display:none !important; }
+.scan-result-layout > .species-art { min-height:160px; }
+@media (max-width:620px) {
+  .scan-result-layout { grid-template-columns:1fr; }
+  .scan-result-layout > .species-art { max-height:220px; }
+}
+
+
+/* Research Edition final readability and gameplay pass. */
+:root { --pn-text-strong:#17364b; --pn-text-body:#40596b; --pn-text-muted:#596f7f; --pn-readable-line:#d7e2e9; }
+
+/* Cards with the light v12 surface must never inherit the former pale-on-dark text palette. */
+#view-root .species-card,
+#view-root .zoopedia-card,
+#view-root .relative-card { color:#40596b !important; }
+#view-root .species-card { background:#fff !important; border-color:#d8e4eb !important; }
+#view-root .species-card-copy h3,
+#view-root .species-card h3 { color:#17364b !important; font-size:17px !important; line-height:1.3 !important; }
+#view-root .species-card-copy p:not(.latin),
+#view-root .species-card p:not(.latin) { color:#40596b !important; font-size:12px !important; line-height:1.65 !important; }
+#view-root .species-card-copy .latin,
+#view-root .species-card .latin { color:#526b7b !important; font-size:11px !important; }
+#view-root .species-card-copy .species-era { color:#31756f !important; }
+#view-root .species-card-bottom { border-top:1px solid #e3ebf0 !important; }
+#view-root .species-card-bottom span { color:#526b7b !important; }
+#view-root .species-card-art-wrap { position:relative; min-width:0; overflow:hidden; border-radius:12px 12px 0 0; }
+#view-root .species-card-art-wrap .species-card-art { min-width:0; height:190px; min-height:190px; overflow:hidden; }
+#view-root .species-card-art-wrap .species-card-art img { display:block; max-width:100%; max-height:100%; object-fit:contain; }
+#view-root .species-card-art-wrap .locked-overlay { z-index:5; }
+
+#view-root .relative-card { background:#fff !important; border-color:#d8e4eb !important; box-shadow:0 8px 24px rgba(25,48,65,.07) !important; }
+#view-root .relative-card h3 { color:#17364b !important; font-size:16px !important; line-height:1.3 !important; margin:10px 0 4px !important; }
+#view-root .relative-card .latin { color:#536b7b !important; font-size:11px !important; }
+#view-root .relative-card .relative-description,
+#view-root .relative-card > p { color:#40596b !important; font-size:12px !important; line-height:1.65 !important; }
+#view-root .relative-card .relative-relation,
+#view-root .relative-card .relative-card-footer span,
+#view-root .relative-card .reference-number { color:#50697a !important; font-size:10px !important; }
+#view-root .relative-card .relative-species-mark { background:#e8f2f5 !important; border:1px solid #cbdce5 !important; color:#28556c !important; }
+#view-root .relative-card.researched { background:#f4fbf8 !important; border-color:#a9d9cb !important; }
+#view-root .relative-card.evidence-ready { background:#f8fbfd !important; }
+
+#view-root .zoopedia-card { background:#fff !important; border-color:#d8e4eb !important; }
+#view-root .zoopedia-card h3 { color:#17364b !important; font-size:16px !important; }
+#view-root .zoopedia-card .latin { color:#536b7b !important; }
+#view-root .zoopedia-card .zoopedia-description,
+#view-root .zoopedia-card p:not(.latin) { color:#40596b !important; font-size:12px !important; line-height:1.65 !important; }
+#view-root .zoopedia-card .zoopedia-meta,
+#view-root .zoopedia-card .zoopedia-targets { color:#50697a !important; }
+#view-root .zoopedia-unknown h3,
+#view-root .zoopedia-unknown .latin,
+#view-root .zoopedia-unknown .zoopedia-description,
+#view-root .zoopedia-unknown p { color:#728493 !important; }
+
+/* Reference-evidence cards are intentionally dark; all body copy remains readable. */
+.dialog-content .relative-research-context p { color:#d2dfe6 !important; font-size:12px !important; }
+.dialog-content .relative-evidence-card h3 { color:#f4f8fa !important; font-size:15px !important; line-height:1.3 !important; }
+.dialog-content .relative-evidence-card > p,
+.dialog-content .relative-evidence-detail > p { color:#d1dde4 !important; font-size:12px !important; line-height:1.7 !important; }
+.dialog-content .relative-evidence-card small { color:#d1dde4 !important; }
+.dialog-content .relative-evidence-card .relative-evidence-recorded { display:block; margin-top:10px; color:#d1dde4 !important; font-size:11px !important; line-height:1.65 !important; }
+.evidence-mini-game { margin-top:12px; padding:13px; border:1px solid #49616c; border-radius:10px; background:#172a34; }
+.evidence-mini-game-head { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:7px; color:#8ce0cf; font-size:9px; font-weight:850; letter-spacing:.08em; }
+.evidence-mini-game-head strong { color:#d4e2e9; font-size:9px; letter-spacing:.02em; }
+.evidence-mini-game h4 { margin:0 0 5px; color:#f4f8fa; font-size:13px; }
+.dialog-content .evidence-mini-game > p { margin:0 0 10px; color:#d0dce2 !important; font-size:11px !important; line-height:1.6 !important; }
+.evidence-mini-choices { display:grid; gap:7px; }
+.evidence-mini-choice { display:block; width:100%; padding:9px 10px; border:1px solid #49616c; border-radius:8px; background:#263b46; color:#edf5f8; font-size:11px; line-height:1.5; text-align:left; cursor:pointer; }
+.evidence-mini-choice:hover { border-color:#70d7c1; background:#2d4a50; }
+.evidence-mini-choice.correct { border-color:#3ca788; background:#143f36; color:#d8fff0; }
+.evidence-mini-choice.incorrect { border-color:#c27c3a; background:#4a3320; color:#ffdfb4; }
+.dialog-content .evidence-mini-game .evidence-mini-feedback { margin:9px 0 0 !important; color:#c6d8df !important; }
+.evidence-mini-game.correct .evidence-mini-feedback { color:#99e7c7 !important; }
+.evidence-confidence legend { color:#e9f1f4 !important; }
+.confidence-option strong { color:#f1f6f8 !important; }
+.confidence-option small { color:#cedce2 !important; }
+
+/* DNA double helix is a primary task element, not a hidden decorative graphic. */
+.dna-helix-module { margin:14px 0 13px !important; padding:19px !important; background:linear-gradient(160deg,#f9fcfe,#eef6f8) !important; border-color:#d4e4ec !important; }
+.dna-helix-module-head { align-items:flex-start; margin-bottom:11px !important; }
+.dna-helix-module-head h3 { color:#17394e !important; }
+.dna-helix-module-head p { color:#526b7b !important; font-size:12px !important; }
+.dna-helix-svg.dna-helix-3d { display:block; width:100%; height:auto; min-height:220px !important; max-height:300px; background:radial-gradient(ellipse at 50% 45%,#e3f4f4,#f6fafc 69%) !important; border:1px solid #d5e5eb !important; }
+.dna-helix-svg .helix-axis { stroke:#c9dce2; stroke-dasharray:4 7; stroke-width:1.2; }
+.dna-helix-svg .helix-backbone { stroke-width:8 !important; }
+.dna-helix-svg .helix-rung-group line { stroke-width:4 !important; opacity:.92; }
+.dna-helix-svg .helix-rung-group.selected { filter:drop-shadow(0 0 5px rgba(233,159,44,.45)); }
+.dna-helix-svg .helix-rung-group.selected circle { stroke:#e19b2d !important; stroke-width:4 !important; }
+.dna-helix-svg .helix-rung-group.selected .helix-index { fill:#183d52 !important; font-size:14px !important; }
+.dna-helix-svg .helix-index { fill:#526c7a !important; font-family:ui-monospace,Consolas,monospace; }
+.dna-helix-svg .helix-base { font-size:15px !important; font-family:ui-monospace,Consolas,monospace; }
+.dna-helix-svg .helix-rung-group.mismatch { filter:drop-shadow(0 0 3px rgba(219,144,37,.2)); }
+.dna-helix-legend { border-top-color:#d8e5eb !important; }
+.dna-helix-legend span { color:#526b7b !important; font-size:11px !important; }
+.helix-window-badge { color:#24586a !important; background:#e5f3f3 !important; border-color:#c5e4df !important; }
+
+/* Distinct manual objectives in the field, with clickable discovery points above the scanner grid. */
+.field-mini-objective { display:flex; align-items:center; flex-wrap:wrap; gap:8px; justify-content:space-between; margin:0 0 11px; padding:9px 11px; border:1px solid #506b76; border-radius:8px; background:#1b3039; color:#e6f1f4; font-size:11px; }
+.field-mini-objective strong { color:#86dfcd; }
+.field-mini-objective span { color:#d9e8ed; font-weight:750; }
+.field-discovery-marker { position:absolute; z-index:5; display:flex; align-items:center; gap:5px; max-width:150px; padding:5px 7px 5px 5px; border:1px solid #e7bd73; border-radius:8px; background:rgba(20,38,47,.94); color:#ffe6b1; box-shadow:0 5px 16px rgba(7,18,25,.22); cursor:pointer; transform:translate(-8%,-50%); }
+.field-discovery-marker span { display:grid; place-items:center; width:21px; height:21px; flex:0 0 21px; border-radius:6px; background:#986a28; color:#fff7e7; font-size:13px; font-weight:900; }
+.field-discovery-marker small { max-width:112px; color:#fff0d3; font-size:9px; font-weight:800; line-height:1.25; text-align:left; }
+.field-discovery-marker:hover { background:#2c4650; border-color:#fff0b4; }
+.field-discovery-marker.discovered { border-color:#7bd4b5; background:rgba(17,65,56,.95); color:#dcfff2; cursor:default; }
+.field-discovery-marker.discovered span { background:#23876e; }
+.field-discovery-marker.discovered small { color:#d7fff0; }
+.field-scan-pad.surface .field-discovery-marker { border-radius:3px; }
+.field-scan-pad.preservation .field-discovery-marker { border-style:dashed; border-color:#8cd9ec; color:#e2f8ff; }
+.field-scan-pad.preservation .field-discovery-marker span { background:#286d86; }
+.field-scanner-reticle { z-index:3; }
+.field-scan-grid { z-index:0; }
+.field-scan-landmark { z-index:1; }
+.field-scan-hud { z-index:6; }
+.field-scan-hint { z-index:6; }
+.field-scan-sweep { z-index:2; }
+
+/* Status bars now visualize the simulation target bands. */
+.rna-signal-plot { align-items:flex-end; }
+.rna-signal-plot span { opacity:1 !important; transition:height .16s ease,background .16s ease,filter .16s ease; }
+.rna-signal-plot span.signal-good { background:linear-gradient(180deg,#55dca6,#16885c) !important; box-shadow:0 0 8px rgba(39,183,119,.22); }
+.rna-signal-plot span.signal-warn { background:linear-gradient(180deg,#ffd16e,#c68c22) !important; }
+.rna-signal-plot span.signal-bad { background:linear-gradient(180deg,#ff8f7f,#bb4141) !important; }
+.rna-signal-status { display:inline-flex; align-items:center; margin-top:8px; padding:6px 9px; border-radius:7px; border:1px solid #d5e0e8; background:#f5f8fa; color:#8b5f20; font-size:10px; font-weight:850; letter-spacing:.04em; }
+.rna-signal-status.complete { color:#126444; border-color:#a5ddc4; background:#e7f8ef; }
+.rna-signal-status.adjusting { color:#8e5f17; border-color:#ecd09a; background:#fff8e9; }
+.rna-montage-footer .button:disabled { color:#71808c !important; background:#e7edf1 !important; border-color:#d6e0e6 !important; cursor:not-allowed !important; box-shadow:none !important; }
+
+.reference-photo-art .art-placeholder { position:absolute; inset:0; display:grid; place-items:center; background:linear-gradient(145deg,#eaf4f5,#f7fafc); color:#316b77; }
+.reference-photo-art .art-placeholder small { color:#526d7c; font-size:9px; font-weight:850; letter-spacing:.06em; }
+.species-remote-art .reference-photo-source { z-index:4; }
+.species-remote-art img[hidden] { display:none !important; }
+
+/* Light surfaces carry dark labels; dark panels keep their own bright palette. */
+#view-root .relative-card .pill { color:inherit; }
+#view-root .relative-card .pill.success { color:#146752 !important; background:#e4f7ef !important; border-color:#b4e7d4 !important; }
+#view-root .relative-card .pill.warning { color:#8a5c16 !important; background:#fff4de !important; border-color:#efd4a1 !important; }
+#view-root .relative-card .pill.muted { color:#617482 !important; background:#eef3f6 !important; border-color:#dbe5ea !important; }
+#view-root .paleo-dossier-body h2 { color:#17394f !important; }
+#view-root .paleo-dossier-body .latin { color:#526b7b !important; }
+#view-root .paleo-dossier-body p,
+#view-root .paleo-dossier-body li { color:#40596b !important; }
+
+@media (max-width:800px) {
+  .dna-helix-module { padding:13px !important; }
+  .dna-helix-svg.dna-helix-3d { min-height:170px !important; }
+  .field-discovery-marker { max-width:115px; padding:4px; }
+  .field-discovery-marker small { font-size:8px; }
+  .evidence-mini-choices { gap:6px; }
+}

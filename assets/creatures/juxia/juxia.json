@@ -1,0 +1,64 @@
+{
+  "name": "Juxia",
+  "scientificName": "Juxia sharamurenensis",
+  "era": "Cenozoic",
+  "period": "Orta Eosen",
+  "gci": 4.8,
+  "diet": "Otçul",
+  "region": "İç Moğolistan · Çin",
+  "dimensions": "Orta boy erken tektoynaklı; ölçü aralığı kaynak kaydına göre girilecek",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Juxia sharamurenensis, Eosen döneminde Asya’da yaşamış erken bir tektoynaklı memelidir. Hyracodontidae ve erken gergedan akrabalarının evrimsel çeşitliliğini incelemek için önemli bir fosil kaydıdır.",
+  "ecology": "Orta Eosen Asya karasal ekosistemlerinde yaşamıştır. Habitat ve beslenme ayrıntıları, bulunduğu formasyon ve diş morfolojisi kaynaklarıyla desteklenmelidir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; biyolojik ölçüm değildir.",
+  "scanClues": [
+    "Tektoynaklılara özgü diş ve uzuv özellikleri",
+    "Eosen yaşlı karasal tortullar",
+    "Kafatası ve postkraniyal kemik karşılaştırması"
+  ],
+  "relatives": [
+    {
+      "id": "sumatran-rhino",
+      "name": "Sumatra gergedanı",
+      "scientificName": "Dicerorhinus sumatrensis",
+      "relationship": "Rhinocerotoidea için yaşayan karşılaştırma",
+      "cost": 23000,
+      "note": "Juxia ile doğrudan yakın tür veya ata olarak gösterilmez. Yaşayan gergedanlar, erken rhinocerotoid anatomisi için sınırlı ve geniş bir karşılaştırma sağlar."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 62,
+    "nutrient": 70,
+    "pace": 55
+  },
+  "referenceSequence": "ATGCCGTAACGTTAGCGATACGTC",
+  "baseStats": {
+    "sizeM": 2.0,
+    "weightKg": 180,
+    "hp": 55,
+    "speed": 58,
+    "armor": 28,
+    "mobility": 62
+  },
+  "assetId": "MAMM-008",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "juxia",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Camarasaurus lentus",
+  "scientificName": "Camarasaurus lentus",
+  "era": "Mesozoic",
+  "period": "Geç Jura",
+  "gci": 5.9,
+  "diet": "Otçul",
+  "region": "Morrison Formasyonu · Utah, ABD",
+  "dimensions": "Yaklaşık 15 m uzunluğa ulaşabilir",
+  "weight": "Tahminler birey ve modele göre değişir; kaynak doğrulaması bekleniyor",
+  "summary": "Camarasaurus lentus, Morrison Formasyonu’ndan bilinen uzun boyunlu bir sauropod dinozordur. Kısa ve güçlü kafatası ile kaşık biçimli dişleri bitkisel beslenme yorumunu destekler.",
+  "ecology": "Yaklaşık 150 milyon yıl önce Kuzey Amerika’nın nehir ve taşkın ovası ortamlarında yaşamıştır. Bitki örtüsü ve mevsimsel su erişimi paleoekolojik bağlamın parçasıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik karmaşıklık değildir.",
+  "scanClues": [
+    "Kaşık biçimli sauropod dişleri",
+    "Kameralı omurlar ve büyük uzuv kemikleri",
+    "Morrison Formasyonu Geç Jura tortulları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "high"
+  },
+  "incubationProfile": {
+    "thermal": 55,
+    "nutrient": 90,
+    "pace": 42
+  },
+  "referenceSequence": "CGTATGACCTGAGCTTACCGATGA",
+  "baseStats": {
+    "sizeM": 15.0,
+    "weightKg": 18000,
+    "hp": 94,
+    "speed": 28,
+    "armor": 74,
+    "mobility": 24
+  },
+  "assetId": "MESO-006",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Camarasaurus lentus · U.S. National Park Service",
+      "url": "https://www.nps.gov/dino/learn/nature/camarasaurus-lentus.htm",
+      "field": "dönem, formasyon, beslenme, ölçü"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "camarasaurus-lentus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

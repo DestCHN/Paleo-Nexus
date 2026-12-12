@@ -1,0 +1,92 @@
+{
+  "id": "carcharodontosaurus",
+  "name": "Carcharodontosaurus",
+  "scientificName": "Carcharodontosaurus saharicus",
+  "era": "Mesozoic",
+  "period": "Geç Kretase",
+  "gci": 9.0,
+  "stage": "locked",
+  "diet": "Etçil",
+  "region": "Kuzey Afrika",
+  "dimensions": "Yaklaşık 12–13 m uzunluk",
+  "weight": "Birkaç ton; tahminler değişir",
+  "summary": "Büyük bir theropod yırtıcı. Boyut tahminleri fosil örneklerine göre değişebilir; avlanma davranışları doğrudan gözlenemez.",
+  "ecology": "Geç Kretase Kuzey Afrika ekosistemlerinde yaşamış büyük bir etçildi. Belirli avlanma davranışları varsayım olarak belirtilmelidir.",
+  "gciNote": "GCI 9,0: oyun içindeki en yüksek zorluk seviyelerinden biri.",
+  "scanClues": [
+    "Büyük theropod dişleri ve kafatası parçaları",
+    "Güçlü arka uzuvlarla uyumlu kemikler",
+    "Geç Kretase Kuzey Afrika katmanı"
+  ],
+  "relatives": [
+    {
+      "id": "chicken",
+      "name": "Evcil tavuk",
+      "scientificName": "Gallus gallus domesticus",
+      "relationship": "Yaşayan dinozor karşılaştırma referansı",
+      "cost": 28000,
+      "note": "Kuşlar theropod dinozor soyunun yaşayan üyeleridir; büyük yırtıcı bir theropodun birebir eşdeğeri değildir."
+    },
+    {
+      "id": "crocodile",
+      "name": "Nil timsahı",
+      "scientificName": "Crocodylus niloticus",
+      "relationship": "Yaşayan arkozor karşılaştırma referansı",
+      "cost": 25000,
+      "note": "Daha geniş arkozor biyolojisi için karşılaştırma verisi sunar; theropodun doğrudan yakın akrabası değildir."
+    },
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan theropod soy referansı",
+      "cost": 19000,
+      "note": "Kuşlar yaşayan theropod dinozorlardır; bacak ve iskelet özellikleri karşılaştırılabilir ancak büyük yırtıcının birebir modeli değildir."
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "scientificName": "Dromaius novaehollandiae",
+      "relationship": "Yaşayan kuş referansı",
+      "cost": 18500,
+      "note": "Hareket ve kas-iskelet özellikleri için karşılaştırma sunar; Carcharodontosaurus'un doğrudan eşdeğeri değildir."
+    },
+    {
+      "id": "cassowary",
+      "name": "Kasuar",
+      "scientificName": "Casuarius casuarius",
+      "relationship": "Yaşayan kuş referansı",
+      "cost": 18000,
+      "note": "Karasal hareket ve yaşayan kuş anatomisi için karşılaştırma sağlar; büyük theropodun boyut ve beslenmesini temsil etmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "low"
+  },
+  "incubationProfile": {
+    "thermal": 72,
+    "nutrient": 96,
+    "pace": 42
+  },
+  "referenceSequence": "GGCATACCTTAGCGTACGATTCGA",
+  "baseStats": {
+    "sizeM": 12.5,
+    "weightKg": 7000,
+    "hp": 98,
+    "speed": 58,
+    "armor": 74,
+    "mobility": 36
+  },
+  "image": "portrait.webp",
+  "assetId": "MESO-004",
+  "referenceTargetCount": 2,
+  "catalogGroup": "Dinosauria",
+  "catalogVisible": true,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

@@ -1,0 +1,37 @@
+{
+    "id": "protoceratops",
+    "name": "PROTOCERATOPS",
+    "scientificName": "Protoceratops andrewsi",
+    "region": "mongolia",
+    "tierClass": "tier-common",
+    "tierName": "COMMON",
+    "maxFossils": 25,
+    "maxLevel": 40,
+    "image": "portrait.png",
+    "baseStats": {
+        "hp": 420,
+        "damage": 75,
+        "armor": "3%",
+        "speed": 115,
+        "crit": "8%",
+        "ferocity": "520",
+        "income": 35
+    },
+    "maxStats": {
+        "hp": 2100,
+        "hpPercent": 85,
+        "damage": 375,
+        "dmgPercent": 82,
+        "armor": "8%",
+        "armPercent": 12,
+        "speed": 145,
+        "spdPercent": 84,
+        "crit": "24%",
+        "critPercent": 55,
+        "ferocity": "1850",
+        "income": 175
+    },
+    "description": "Küçük yapılı, güçlü gagası ve karakteristik boyun fırfırıyla tanınan erken dönem bir ceratopsian.",
+    "assetId": "PROC-001",
+    "diet": "HERBIVORE"
+}

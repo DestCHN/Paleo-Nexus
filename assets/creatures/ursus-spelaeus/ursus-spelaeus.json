@@ -1,0 +1,64 @@
+{
+  "name": "Mağara Ayısı",
+  "scientificName": "Ursus spelaeus",
+  "era": "Cenozoic",
+  "period": "Orta–Geç Pleistosen",
+  "gci": 6.2,
+  "diet": "Otçul ağırlıklı hepçil",
+  "region": "Avrupa ve Batı Avrasya",
+  "dimensions": "Büyük ayı; boyutlar bölgeye ve alt gruba göre değişir",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Ursus spelaeus, Avrupa ve Avrasya mağara yataklarında çok sayıda kalıntısı bulunan büyük bir Pleistosen ayısıdır. Kafatası, diş aşınması ve izotop verileri beslenme yorumlarını destekler.",
+  "ecology": "Mağaraları barınak ve kış uykusu alanı olarak kullanmış olabilir. Birçok popülasyonda bitkisel beslenmenin önemli olduğu düşünülür; tüm gruplar için tek tip davranış varsayılmamalıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik değer değildir.",
+  "scanClues": [
+    "Büyük ayı kafatası ve azı dişleri",
+    "Mağara çökellerinde yoğun kemik birikimi",
+    "Pleistosen Avrupa fauna bağlamı"
+  ],
+  "relatives": [
+    {
+      "id": "brown-bear",
+      "name": "Boz ayı",
+      "scientificName": "Ursus arctos",
+      "relationship": "Yakın yaşayan Ursus karşılaştırması",
+      "cost": 24000,
+      "note": "Mağara ayısı ile yaşayan ayılar arasında filogenetik ilişki vardır; boz ayı birebir ata veya genetik kopya değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "medium",
+    "stability": "high"
+  },
+  "incubationProfile": {
+    "thermal": 60,
+    "nutrient": 80,
+    "pace": 42
+  },
+  "referenceSequence": "CTAGGCTAACGTTACCGATGGTAC",
+  "baseStats": {
+    "sizeM": 2.8,
+    "weightKg": 500,
+    "hp": 92,
+    "speed": 50,
+    "armor": 68,
+    "mobility": 38
+  },
+  "assetId": "MAMM-013",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "ursus-spelaeus",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

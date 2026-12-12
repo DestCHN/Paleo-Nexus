@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Isı kararlılığı simülasyon illüstrasyonu</title><desc id="desc">Sıcaklık sensörleri ve kontrollü bir kültür haznesi içeren özgün laboratuvar çizimi.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123344"/><stop offset="1" stop-color="#07121d"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9f4f1" stop-opacity=".34"/><stop offset="1" stop-color="#35bddd" stop-opacity=".06"/></linearGradient>
+  <linearGradient id="heat" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#f4a24d"/><stop offset="1" stop-color="#ffda89"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="640" height="420" rx="24" fill="url(#bg)"/>
+<g opacity=".18" stroke="#5ed9e7"><path d="M30 70H610M30 130H610M30 190H610M30 250H610M30 310H610M30 370H610"/><path d="M90 30V390M170 30V390M250 30V390M330 30V390M410 30V390M490 30V390M570 30V390"/></g>
+<circle cx="320" cy="210" r="154" fill="none" stroke="#3a91a9" stroke-width="2" opacity=".42"/><circle cx="320" cy="210" r="127" fill="none" stroke="#3a91a9" stroke-dasharray="5 10" opacity=".4"/>
+<g transform="translate(235 68)">
+  <path d="M55 18h60v25l18 25v190a30 30 0 0 1-30 30H67a30 30 0 0 1-30-30V68l18-25z" fill="url(#glass)" stroke="#80dce1" stroke-width="3"/>
+  <path d="M41 178q69-21 128 0v78a29 29 0 0 1-29 29H70a29 29 0 0 1-29-29z" fill="#1c8ea5" opacity=".45"/>
+  <path d="M41 178q69-21 128 0" fill="none" stroke="#8bf2e7" stroke-width="3"/>
+  <rect x="72" y="0" width="26" height="26" rx="7" fill="#173f50" stroke="#83e4e5" stroke-width="2"/>
+  <path d="M85 42v-20" stroke="#83e4e5" stroke-width="3"/>
+  <g fill="#72e2d6" filter="url(#glow)"><circle cx="69" cy="207" r="5"/><circle cx="112" cy="224" r="4"/><circle cx="87" cy="250" r="3"/><circle cx="128" cy="194" r="3"/></g>
+  <path d="M26 103h-18m18 33H8m18 33H8M151 103h18m-18 33h18m-18 33h18" stroke="#6dd2e5" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(485 78)">
+  <rect width="108" height="150" rx="15" fill="#0b1b29" stroke="#3e7185" stroke-width="2"/>
+  <text x="54" y="27" text-anchor="middle" fill="#9cc1ce" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">THERMAL</text>
+  <rect x="47" y="43" width="14" height="72" rx="7" fill="#173949" stroke="#8bdde5" stroke-width="2"/>
+  <circle cx="54" cy="118" r="17" fill="#f0a34d" stroke="#ffd18a" stroke-width="2"/>
+  <rect x="51" y="70" width="6" height="49" rx="3" fill="url(#heat)"/>
+  <text x="54" y="143" text-anchor="middle" fill="#f7c783" font-family="Segoe UI, sans-serif" font-size="10">36.8°</text>
+</g>
+<g transform="translate(44 325)" fill="none" stroke="#4ccbd9" stroke-width="3"><path d="M0 37h76l18-17 20 10 23-26 20 16h64"/><circle cx="94" cy="20" r="5" fill="#ffc16e" stroke="none"/><circle cx="137" cy="4" r="5" fill="#ffc16e" stroke="none"/></g>
+<text x="42" y="48" fill="#72dcea" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" letter-spacing="2">HEAT STABILITY / MODEL</text>
+</svg>

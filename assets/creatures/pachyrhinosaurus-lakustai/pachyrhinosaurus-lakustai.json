@@ -1,0 +1,72 @@
+{
+  "name": "Pachyrhinosaurus lakustai",
+  "scientificName": "Pachyrhinosaurus lakustai",
+  "era": "Mesozoic",
+  "period": "Geç Kretase · Kampaniyen",
+  "gci": 6.4,
+  "diet": "Otçul",
+  "region": "Wapiti Formasyonu · Alberta, Kanada",
+  "dimensions": "Büyük centrosaurine ceratopsid; ölçü aralığı kaynak kaydına göre girilecek",
+  "weight": "Kaynak doğrulaması bekleniyor",
+  "summary": "Pachyrhinosaurus lakustai, Alberta’daki Pipestone Creek ve Wapiti Formasyonu fosil yataklarından bilinen bir centrosaurine ceratopsiddir. Burun bölgesindeki kalın kemiksi çıkıntı, türü ayırt eden önemli anatomik özelliklerdendir.",
+  "ecology": "Geç Kretase Kampaniyen döneminde Alberta’nın kıyı ovası ekosistemlerinde yaşamıştır. Büyük kemik yatakları farklı yaş gruplarına ait bireyleri içerir; sürü davranışı çıkarım olarak ele alınmalıdır.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek biyolojik veya genetik ölçü değildir.",
+  "scanClues": [
+    "Burun bölgesindeki kalın kemiksi yastık",
+    "Ceratopsid boynuz ve fırfır kemikleri",
+    "Wapiti Formasyonu Kampaniyen bonebed kayıtları"
+  ],
+  "relatives": [
+    {
+      "id": "ostrich",
+      "name": "Deve kuşu",
+      "scientificName": "Struthio camelus",
+      "relationship": "Yaşayan dinozor kolu (Aves) · geniş karşılaştırma",
+      "cost": 22000,
+      "note": "Kuşlar yaşayan dinozor soyudur. Deve kuşu yalnızca karşılaştırma örneğidir; bu fosil türün tür düzeyinde en yakın yaşayan akrabası olduğu iddia edilmez."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "medium",
+    "expression": "high",
+    "stability": "medium"
+  },
+  "incubationProfile": {
+    "thermal": 58,
+    "nutrient": 88,
+    "pace": 48
+  },
+  "referenceSequence": "ACGTTAGCGATCCGTATGACCTGA",
+  "baseStats": {
+    "sizeM": 5.5,
+    "weightKg": 2500,
+    "hp": 86,
+    "speed": 42,
+    "armor": 80,
+    "mobility": 36
+  },
+  "assetId": "MESO-009",
+  "catalogGroup": "Dinosauria",
+  "category": "Dinosaur",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "bibliography": [
+    {
+      "title": "Pachyrhinosaurus lakustai bonebed · Wapiti Formation",
+      "url": "https://cris.unibo.it/handle/11585/450169",
+      "field": "taksonomi, Wapiti Formasyonu, yaş"
+    }
+  ],
+  "taxonomicCaution": "",
+  "id": "pachyrhinosaurus-lakustai",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}

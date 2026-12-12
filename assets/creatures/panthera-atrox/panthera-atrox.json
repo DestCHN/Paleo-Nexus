@@ -1,0 +1,64 @@
+{
+  "name": "Amerikan Aslanı",
+  "scientificName": "Panthera atrox",
+  "era": "Cenozoic",
+  "period": "Geç Pleistosen",
+  "gci": 7.0,
+  "diet": "Etçil",
+  "region": "Kuzey Amerika",
+  "dimensions": "Yaklaşık 2,5 m gövde uzunluğu; ölçüm tanımı ve örneğe göre değişir",
+  "weight": "Büyük bireylerde 230–360 kg aralığına ulaşan tahminler vardır; belirsizlik yüksektir",
+  "summary": "Panthera atrox, Kuzey Amerika Pleistosen faunasının büyük kedigillerinden biridir. Kafatası, dişler ve uzuv kemikleri doğrudan fosil kanıtıdır; avlanma ve sosyal davranış ayrıntıları ayrıca çıkarım gerektirir.",
+  "ecology": "Pleistosen Kuzey Amerika’da açık alanlar ve mozaik habitatlarda yaşamış büyük bir yırtıcıdır. Bölgesel fosil kayıtları, farklı büyük otçul ve etçil taksonlarla aynı peyzajı paylaştığını gösterir.",
+  "gciNote": "GCI oyun içi zorluk puanıdır; gerçek üretim olasılığı değildir.",
+  "scanClues": [
+    "Büyük Panthera kafatası ve dişleri",
+    "Güçlü ön uzuv ve omuz kuşağı",
+    "Kuzey Amerika Pleistosen fosil bağlamı"
+  ],
+  "relatives": [
+    {
+      "id": "lion",
+      "name": "Aslan",
+      "scientificName": "Panthera leo",
+      "relationship": "En yakın yaşayan karşılaştırma türü",
+      "cost": 28000,
+      "note": "Panthera leo, yaşayan türler içinde uygun karşılaştırmadır. Amerikan aslanı ayrı bir soyu tükenmiş türdür; modern aslan birebir genetik karşılık değildir."
+    }
+  ],
+  "rnaProfile": {
+    "signalBalance": "high",
+    "expression": "high",
+    "stability": "low"
+  },
+  "incubationProfile": {
+    "thermal": 67,
+    "nutrient": 85,
+    "pace": 55
+  },
+  "referenceSequence": "CCGATGACTTAGCGTACGATTCGA",
+  "baseStats": {
+    "sizeM": 2.5,
+    "weightKg": 300,
+    "hp": 90,
+    "speed": 70,
+    "armor": 48,
+    "mobility": 67
+  },
+  "assetId": "MAMM-009",
+  "catalogGroup": "Mammalia",
+  "category": "Mammal",
+  "sequenceNote": "24 bp dizi yalnızca eğitim amaçlı sentetik örnektir; bu taksonun yayımlanmış tam genomu olarak yorumlanmamalıdır.",
+  "id": "panthera-atrox",
+  "image": "portrait.webp",
+  "stage": "available",
+  "catalogVisible": true,
+  "dataVerification": "ÖN KAYIT · Sunumdan önce kaynak ve ölçü kayıtları doğrulanmalı",
+  "sequenceKind": "synthetic-educational",
+  "referenceTargetCount": 1,
+  "images": [
+    "portrait.webp"
+  ],
+  "artSource": "user-supplied-placeholder",
+  "artFit": "contain"
+}
