@@ -1,56 +1,65 @@
-# Paleo Nexus 16.3.0
+# Paleo Nexus (v16.3.0)
 
-Genetik biliminin temel adımlarını uygulayarak öğrendiğin bir **eğitim simülasyonu**: bir fosil numunesinden başlayıp tür tanıma, karşılaştırmalı araştırma, DNA/RNA analizi ve gelişim simülasyonuna kadar ilerlersin. Electron, JavaScript ve Node.js ile geliştirildi.
+Fosil kazısından genetik analize ve gelişim simülasyonuna kadar uzanan süreçleri etkileşimli olarak işleyen, Electron ve Node.js tabanlı bir eğitim simülasyonu.
 
-> Bu proje bir ders çalışmasıdır. Biyoreaktör ve genetik bölümleri eğitim amacıyla basitleştirilmiş simülasyonlardır; gerçek bilimsel ya da tıbbi sonuç vermez.
+> **Not:** Bu çalışma bir dönem projesidir. Genetik analiz ve biyoreaktör aşamaları eğitim amacıyla basitleştirilmiştir; gerçek bilimsel veya tıbbi veri niteliği taşımaz.
 
-## Simülasyon akışı
+## Oynanış ve Simülasyon Akışı
 
-1. **Sefer:** Haritadan bir saha seç, tarama ve kazı görevlerini yap. Sefer sırasında hava, ekip ve buluntu olayları çıkar; kararların masraf, süre ve risk getirir.
-2. **Tanı:** Numuneyi tomografiyle tara ve türünü öğren.
-3. **Referans:** Türün yaşayan akrabasını araştır.
-4. **DNA / RNA:** Dizideki hatalı bazları düzelt, genomu birleştir.
-5. **Biyoreaktör:** Üç ayarı seç ve gelişim simülasyonunu çalıştır.
+Uygulama beş temel aşamadan oluşur:
 
-Ana sayfadaki **Devam Et** düğmesi sıradaki işe götürür. İlk açılışta kısa bir öğretici tur çıkar; sağ üstteki "Öğretici" düğmesiyle tekrar açılır.
+1. **Saha Seferi:** Haritadan seçilen bölgede tarama ve kazı yapılır. Sefer sırasında hava durumu, ekip ve buluntu kaynaklı rastgele olaylar çıkar; verilen kararlar bütçe, süre ve risk dengesini etkiler.
+2. **Tanı:** Çıkarılan fosil numunesi tomografi ile taranarak türü belirlenir.
+3. **Referans Araştırması:** Belirlenen türün günümüzde yaşayan akrabaları incelenir.
+4. **DNA / RNA Analizi:** Genetik dizideki hatalı bazlar tespit edilip düzeltilir ve genom birleştirilir.
+5. **Biyoreaktör:** Gerekli parametreler ayarlanarak gelişim simülasyonu başlatılır.
 
-**Bilimsel Süreç** sayfası, bir canlının yeniden yaratılmasının 6 adımını gerçek bilimle, simülasyondaki karşılığıyla ve bilimsel sınırıyla karşılaştırır (kaynaklar sayfanın altında). Ek bölümler: **Bilgi Etkinlikleri** (öğrenilenleri pekiştiren kısa etkinlikler; bütçe katkısı sağlar), **Sağlık Genetiği** (4 hastalık, 12 soru), PaleoPedia, ZooPedia, Genom Arşivi, Deney Günlüğü.
+Ana ekrandaki **Devam Et** butonu kullanıcıyı doğrudan sıradaki aşamaya yönlendirir. İlk açılışta kısa bir tanıtım turu çalışır; ihtiyaç halinde sağ üstteki **Öğretici** butonundan tekrar açılabilir.
 
-## Çalıştırma
+## Ek Modüller
 
-Gereksinim: güncel bir Node.js LTS sürümü.
+* **Bilimsel Süreç:** Yeniden yaratım sürecinin 6 adımını gerçek bilim, simülasyon karşılığı ve bilimsel sınırlar açısından karşılaştırır.
+* **Bilgi Etkinlikleri:** Konuları pekiştiren ve oyun içi bütçe sağlayan kısa etkinlikler.
+* **Sağlık Genetiği:** 4 farklı hastalık ve 12 sorudan oluşan test bölümü.
+* **Arşiv ve Kayıtlar:** PaleoPedia, ZooPedia, Genom Arşivi ve Deney Günlüğü.
 
-```
+## Kurulum ve Çalıştırma
+
+Sistemde güncel bir **Node.js (LTS)** sürümünün kurulu olması gerekir.
+
+```bash
 npm install
 npm start
 ```
 
-Testler:
+Testleri çalıştırmak için:
 
-```
+```bash
 npm test
 ```
 
-Windows kurulum dosyası için: `npm run build`
+Windows kurulum paketi (`.exe`) oluşturmak için:
 
-## Proje yapısı
+```bash
+npm run build
+```
 
-| Yer | Görev |
-| --- | --- |
-| `main.js` | Simülasyon kuralları, kayıt dosyası, ödül ve saha olayı hesapları (ana süreç) |
-| `preload.js` | Arayüz ile ana süreç arasındaki güvenli köprü |
-| `game-engine.js` | Ortak simülasyon hesapları |
-| `js/app.js` | Arayüz ve ekranlar |
-| `js/minigames.js`, `js/tour.js`, `js/field-events.js` | Mini oyunlar, öğretici tur, saha olayları |
-| `assets/creatures` | Tür profilleri ve görselleri |
-| `tests/` | Otomatik testler |
+## Proje Yapısı
 
-Simülasyon kuralları arayüzde değil `main.js` içinde hesaplanır; böylece kullanıcı arayüzden sonuçları değiştiremez.
+| Dosya / Klasör | Açıklama |
+| :--- | :--- |
+| `main.js` | Ana süreç; simülasyon kuralları, kayıt yönetimi, ödül ve saha olayı hesaplamaları |
+| `preload.js` | Arayüz ile ana süreç arasındaki güvenli iletişim köprüsü |
+| `game-engine.js` | Ortak simülasyon hesaplama motoru |
+| `js/app.js` | Arayüz yönetimi ve ekran geçişleri |
+| `js/minigames.js` | Mini oyun mekanikleri |
+| `js/tour.js` | İlk açılış öğretici turu |
+| `js/field-events.js` | Saha seferlerinde çıkan rastgele olaylar |
+| `assets/creatures/` | Tür profilleri ve görselleri |
+| `tests/` | Otomatik test dosyaları |
 
-## Geliştirme süreci
+*Tüm simülasyon hesaplamaları arayüz yerine `main.js` (ana süreç) tarafında yürütülür.*
 
-Projenin tasarımını, simülasyon akışını ve test kararlarını ben yönettim. Kod yazımında yapay zekâ asistanından yardım aldım; çıkan sonuçları denedim, hataları bildirip düzelttirdim.
+## Görsel ve Ses Kaynakları
 
-## Görsel ve ses notları
-
-Tür görselleri ders amacıyla kullanılan yer tutucu sanattır; kaynaklar `assets/references/IMAGE_CREDITS.md` içinde. Ses dosyaları pakete dahil değildir.
+Projede eğitim amaçlı geçici tür görselleri kullanılmıştır. Görsel kaynaklarının listesi `assets/references/IMAGE_CREDITS.md` dosyasında yer alır. Ses dosyaları depo boyutunu korumak amacıyla pakete dahil edilmemiştir.
