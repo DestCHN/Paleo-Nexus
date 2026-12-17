@@ -63,3 +63,10 @@ npm run build
 ## Görsel ve Ses Kaynakları
 
 Projede eğitim amaçlı geçici tür görselleri kullanılmıştır. Görsel kaynaklarının listesi `assets/references/IMAGE_CREDITS.md` dosyasında yer alır. Ses dosyaları depo boyutunu korumak amacıyla pakete dahil edilmemiştir.
+
+## Ekip
+
+* [@DestCHN](https://github.com/DestCHN) (Proje Sahibi)
+* [@ahmet66ad982](https://github.com/ahmet66ad982)
+* [@eyllulce](https://github.com/eyllulce)
+* [@sudenurbygl](https://github.com/sudenurbygl)
