@@ -66,7 +66,7 @@ Projede eğitim amaçlı geçici tür görselleri kullanılmıştır. Görsel ka
 
 ## Ekip
 
-* [@DestCHN](https://github.com/DestCHN) (Proje Sahibi)
+* [@DestCHN](https://github.com/DestCHN)
 * [@ahmet66ad982](https://github.com/ahmet66ad982)
 * [@eyllulce](https://github.com/eyllulce)
 * [@sudenurbygl](https://github.com/sudenurbygl)
